@@ -1,7 +1,7 @@
 {
- "version": "0.7.6",
- "file": "AI-Typing-Translator-Windows-IME-v0.7.6.zip",
- "size": 37120840,
+ "version": "0.7.7",
+ "file": "AI-Typing-Translator-Windows-IME-v0.7.7.zip",
+ "size": 37534895,
  "date": "2026-12-01",
- "notes": "修好「检查更新」：显示下载进度、解压、管理员确认、安装中，出错会写原因"
+ "notes": "网页、微信里选中文字按 Alt+Q 也能翻译；填好 API Key 后自动测出最快的 3 个模型，出错自动切换"
 }
