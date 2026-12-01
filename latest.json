@@ -1,7 +1,7 @@
 {
- "version": "0.7.9",
- "file": "AI-Typing-Translator-Windows-IME-v0.7.9.zip",
- "size": 37561709,
+ "version": "0.7.11",
+ "file": "AI-Typing-Translator-Windows-IME-v0.7.11.zip",
+ "size": 37573203,
  "date": "2026-12-01",
- "notes": "微信等软件打完字点「译」不再提示不在输入框；三条译文不再挤在一起；Alt+Q 翻译窗口的原文、译文都能直接改"
+ "notes": "新的翻译卡片：原文、译文都能随意改和选取，支持 # 标题、1/2/3 自动编号、折叠；宽高跟着内容变，出现在正在打字的地方"
 }
