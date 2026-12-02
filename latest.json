@@ -1,7 +1,7 @@
 {
- "version": "0.7.15",
- "file": "AI-Typing-Translator-Windows-IME-v0.7.15.zip",
- "size": 37687386,
+ "version": "0.7.16",
+ "file": "AI-Typing-Translator-Windows-IME-v0.7.16.zip",
+ "size": 37734133,
  "date": "2026-12-02",
- "notes": "逐字确认：打简拼（cc）后按 Tab，先选拼音再选字，越用越准；修好更新后设置里显示旧版本号的问题"
+ "notes": "格子像手机：左边拼音、右边字（Tab / Ctrl+Tab 换拼音，← → 切换），词在前单字在后，「词频 / 单字」标签；打长句停一下有 AI 整句建议（✨）；翻译用更强的模型，按意思翻，内置外贸术语"
 }
