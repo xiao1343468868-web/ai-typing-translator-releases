@@ -1,7 +1,7 @@
 {
- "version": "0.7.17",
- "file": "AI-Typing-Translator-Windows-IME-v0.7.17.zip",
- "size": 37747076,
+ "version": "0.7.18",
+ "file": "AI-Typing-Translator-Windows-IME-v0.7.18.zip",
+ "size": 37756923,
  "date": "2026-12-02",
- "notes": "硅基流动只列免费模型（5 个自动备用，看消息用免费翻译模型）；Alt+N 在哪里都能打开主程序；格子里按 ` 切换词频 / 单字"
+ "notes": "Alt+Q 先翻选中的字；笔记 / 写作软件里「译」只翻光标所在的那一段（译文框显示原文）；译成别的语言会自动重翻；默认微信绿，可选 6 种颜色"
 }
