@@ -1,7 +1,7 @@
 {
- "version": "0.7.13",
- "file": "AI-Typing-Translator-Windows-IME-v0.7.13.zip",
- "size": 37664301,
+ "version": "0.7.14",
+ "file": "AI-Typing-Translator-Windows-IME-v0.7.14.zip",
+ "size": 37668155,
  "date": "2026-12-02",
- "notes": "以后更新不用重开微信等软件，输入法自己换成新版；按 ] 直接展开候选大格子（以词定字改成 Shift+[ ]）；符号、表情面板全面补全，带最近用过"
+ "notes": "候选大格子和微信一样：按 ] 一行一行往下、[ 往上，数字跟着那一行；更新后提示还有哪些软件在用旧版输入法"
 }
