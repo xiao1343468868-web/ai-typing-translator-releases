@@ -1,7 +1,7 @@
 {
- "version": "0.7.14",
- "file": "AI-Typing-Translator-Windows-IME-v0.7.14.zip",
- "size": 37668155,
+ "version": "0.7.15",
+ "file": "AI-Typing-Translator-Windows-IME-v0.7.15.zip",
+ "size": 37687386,
  "date": "2026-12-02",
- "notes": "候选大格子和微信一样：按 ] 一行一行往下、[ 往上，数字跟着那一行；更新后提示还有哪些软件在用旧版输入法"
+ "notes": "逐字确认：打简拼（cc）后按 Tab，先选拼音再选字，越用越准；修好更新后设置里显示旧版本号的问题"
 }
