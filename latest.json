@@ -1,7 +1,7 @@
 {
- "version": "0.7.18",
- "file": "AI-Typing-Translator-Windows-IME-v0.7.18.zip",
- "size": 37756923,
+ "version": "0.7.19",
+ "file": "AI-Typing-Translator-Windows-IME-v0.7.19.zip",
+ "size": 37765744,
  "date": "2026-12-02",
- "notes": "Alt+Q 先翻选中的字；笔记 / 写作软件里「译」只翻光标所在的那一段（译文框显示原文）；译成别的语言会自动重翻；默认微信绿，可选 6 种颜色"
+ "notes": "更新后主程序没响应会自动重开；Alt+Q 选中的字一定优先于剪贴板；颜色保存后输入法和主程序一起马上变"
 }
