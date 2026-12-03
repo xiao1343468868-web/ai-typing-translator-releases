@@ -1,7 +1,7 @@
 {
-  "version": "0.7.23",
-  "file": "AI-Typing-Translator-Windows-IME-v0.7.23.zip",
-  "size": 38119956,
+  "version": "0.7.24",
+  "file": "AI-Typing-Translator-Windows-IME-v0.7.24.zip",
+  "size": 38317554,
   "date": "2026-12-03",
-  "notes": "老版本学过的词换打法也认（xml / xiao'm'l / csx）；微信和文档里选的词分开记；每个打字功能都能录任意键（单按 Shift / Ctrl 也行）；选过的词放进整句也认；设置里能看到每个版本第一个就对的比例"
+  "notes": "简拼/半截拼音（xiaoml、zenml）不再被英文和纠错抢第一；学过的词按字母也认；本机回放测试（只存本机，设置里可关）；按键全部可自由录制"
 }
