@@ -1,7 +1,7 @@
 {
-  "version": "0.7.25",
-  "file": "AI-Typing-Translator-Windows-IME-v0.7.25.zip",
-  "size": 38365238,
+  "version": "0.7.26",
+  "file": "AI-Typing-Translator-Windows-IME-v0.7.26.zip",
+  "size": 38596103,
   "date": "2026-12-03",
-  "notes": "快速启动台（Alt+空格）：打拼音/简拼/英文打开软件、系统工具、最近文件，直接算、fy 翻译、rw 任务、bwl 备忘录、kb 看板；拼音列 Tab / Ctrl+Tab 可自定义；计算读光标前的算式，支持多步、× ÷、%、接着算"
+  "notes": "智能输入：整句给 3 个候选，接着上一句打更准，加了 2172 个外贸 / 办公场景词，半拼（如 xiaoml）和最后一个字只打声母更准；长句语法模型装好后在后台自动下载（手机热点不下，设置 → 输入法 看进度）"
 }
