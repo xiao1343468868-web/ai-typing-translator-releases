@@ -1,7 +1,7 @@
 {
- "version": "0.7.21",
- "file": "AI-Typing-Translator-Windows-IME-v0.7.21.zip",
- "size": 38101852,
- "date": "2026-12-03",
- "notes": "选过的词用简拼、半拼也认（xml / xiaoml → 小猫龙）；笔记里选中文字右键可以转到看板或任务"
+  "version": "0.7.23",
+  "file": "AI-Typing-Translator-Windows-IME-v0.7.23.zip",
+  "size": 38119956,
+  "date": "2026-12-03",
+  "notes": "老版本学过的词换打法也认（xml / xiao'm'l / csx）；微信和文档里选的词分开记；每个打字功能都能录任意键（单按 Shift / Ctrl 也行）；选过的词放进整句也认；设置里能看到每个版本第一个就对的比例"
 }
