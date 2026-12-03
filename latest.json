@@ -1,7 +1,7 @@
 {
- "version": "0.7.20",
- "file": "AI-Typing-Translator-Windows-IME-v0.7.20.zip",
- "size": 38097988,
+ "version": "0.7.21",
+ "file": "AI-Typing-Translator-Windows-IME-v0.7.21.zip",
+ "size": 38101852,
  "date": "2026-12-03",
- "notes": "快捷键都能自己改（自动查冲突）；拼音打错按 ↑ 改一个音节；词频更像微信 / 微软（yejink → 也尽快），英语 / 印尼语按日常聊天排；笔记里加了任务看板；AI 整句建议默认关闭"
+ "notes": "选过的词用简拼、半拼也认（xml / xiaoml → 小猫龙）；笔记里选中文字右键可以转到看板或任务"
 }
