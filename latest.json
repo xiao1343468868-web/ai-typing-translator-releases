@@ -1,7 +1,7 @@
 {
-  "version": "0.7.24",
-  "file": "AI-Typing-Translator-Windows-IME-v0.7.24.zip",
-  "size": 38317554,
+  "version": "0.7.25",
+  "file": "AI-Typing-Translator-Windows-IME-v0.7.25.zip",
+  "size": 38365238,
   "date": "2026-12-03",
-  "notes": "简拼/半截拼音（xiaoml、zenml）不再被英文和纠错抢第一；学过的词按字母也认；本机回放测试（只存本机，设置里可关）；按键全部可自由录制"
+  "notes": "快速启动台（Alt+空格）：打拼音/简拼/英文打开软件、系统工具、最近文件，直接算、fy 翻译、rw 任务、bwl 备忘录、kb 看板；拼音列 Tab / Ctrl+Tab 可自定义；计算读光标前的算式，支持多步、× ÷、%、接着算"
 }
