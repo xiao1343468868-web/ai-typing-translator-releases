@@ -1,7 +1,7 @@
 {
- "version": "0.7.19",
- "file": "AI-Typing-Translator-Windows-IME-v0.7.19.zip",
- "size": 37765744,
- "date": "2026-12-02",
- "notes": "更新后主程序没响应会自动重开；Alt+Q 选中的字一定优先于剪贴板；颜色保存后输入法和主程序一起马上变"
+ "version": "0.7.20",
+ "file": "AI-Typing-Translator-Windows-IME-v0.7.20.zip",
+ "size": 38097988,
+ "date": "2026-12-03",
+ "notes": "快捷键都能自己改（自动查冲突）；拼音打错按 ↑ 改一个音节；词频更像微信 / 微软（yejink → 也尽快），英语 / 印尼语按日常聊天排；笔记里加了任务看板；AI 整句建议默认关闭"
 }
