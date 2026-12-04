@@ -1,7 +1,7 @@
 {
-  "version": "0.7.26",
-  "file": "AI-Typing-Translator-Windows-IME-v0.7.26.zip",
-  "size": 38596103,
-  "date": "2026-12-03",
-  "notes": "智能输入：整句给 3 个候选，接着上一句打更准，加了 2172 个外贸 / 办公场景词，半拼（如 xiaoml）和最后一个字只打声母更准；长句语法模型装好后在后台自动下载（手机热点不下，设置 → 输入法 看进度）"
+  "version": "0.7.27",
+  "file": "AI-Typing-Translator-Windows-IME-v0.7.27.zip",
+  "size": 38626865,
+  "date": "2026-12-04",
+  "notes": "智能输入第二步：选过的词会用进整句（例如选过一次「定做」，打 keyidingzuozhegechicunma 第一个就是「可以定做这个尺寸吗」），在微信里学的词到别的软件里也一样；只打一个字母（d → 的）不受影响"
 }
