@@ -1,7 +1,7 @@
 {
-  "version": "0.7.27",
-  "file": "AI-Typing-Translator-Windows-IME-v0.7.27.zip",
-  "size": 38626865,
+  "version": "0.7.28",
+  "file": "AI-Typing-Translator-Windows-IME-v0.7.28.zip",
+  "size": 38637554,
   "date": "2026-12-04",
-  "notes": "智能输入第二步：选过的词会用进整句（例如选过一次「定做」，打 keyidingzuozhegechicunma 第一个就是「可以定做这个尺寸吗」），在微信里学的词到别的软件里也一样；只打一个字母（d → 的）不受影响"
+  "notes": "智能输入第三步（试用，默认关）：设置里打开「AI 挑整句」后，打一句拼音停一下，AI 从输入法自己的几个整句里挑最通顺的，挑的不是第一个就放到第 2 个（带 ✨），第一个不动；AI 只回编号，不自己写字。设置 → 回放测试会显示 AI 挑对 / 挑错了几次"
 }
