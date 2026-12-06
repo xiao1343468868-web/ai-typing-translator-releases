@@ -1,7 +1,7 @@
 {
-  "version": "0.7.37",
-  "file": "AI-Typing-Translator-Windows-IME-v0.7.37.zip",
-  "size": 65264289,
+  "version": "0.7.38",
+  "file": "AI-Typing-Translator-Windows-IME-v0.7.38.zip",
+  "size": 65264600,
   "date": "2026-12-06",
-  "notes": "简化：设置→通用里把快速启动台、长句语法模型、本地智能排序、简拼补全、候选旁印尼语、打字记录都收进「高级」折叠区；打字统计改在「概览」页看。功能都还在，只是默认不占版面。"
+  "notes": "修复：网页窗口里点 ChatGPT 等入口后一直停在入口页的问题（网页被入口页盖住）。"
 }
