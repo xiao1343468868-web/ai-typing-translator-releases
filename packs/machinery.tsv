@@ -1,0 +1,185 @@
+# pack id=machinery name=机械五金电气 version=1
+# 来源：自行整理（印尼语/英语对照由 AI 生成，抽查）；无第三方授权限制。
+# 词	拼音	档位	印尼语	英语
+机械设备	ji xie she bei	2	mesin dan peralatan	machinery
+成套设备	cheng tao she bei	2	peralatan lengkap	complete equipment
+生产线	sheng chan xian	2	lini produksi	production line
+流水线	liu shui xian	2	lini perakitan	assembly line
+自动化	zi dong hua	2	otomasi	automation
+半自动	ban zi dong	2	semi otomatis	semi-automatic
+全自动	quan zi dong	2	otomatis penuh	fully automatic
+数控	shu kong	2	CNC	CNC
+数控机床	shu kong ji chuang	2	mesin CNC	CNC machine
+车床	che chuang	2	mesin bubut	lathe
+铣床	xi chuang	2	mesin frais	milling machine
+钻床	zuan chuang	2	mesin bor	drilling machine
+磨床	mo chuang	2	mesin gerinda	grinder
+冲床	chong chuang	2	mesin press	punch press
+折弯机	zhe wan ji	2	mesin tekuk	bending machine
+剪板机	jian ban ji	2	mesin potong plat	shearing machine
+激光切割机	ji guang qie ge ji	2	mesin potong laser	laser cutting machine
+焊机	han ji	2	mesin las	welding machine
+电焊机	dian han ji	2	mesin las listrik	electric welder
+氩弧焊	ya hu han	2	las argon	argon welding
+注塑机	zhu su ji	2	mesin injeksi plastik	injection molding machine
+吹膜机	chui mo ji	2	mesin blow film	film blowing machine
+挤出机	ji chu ji	2	mesin ekstrusi	extruder
+包装机	bao zhuang ji	2	mesin pengemas	packaging machine
+封口机	feng kou ji	2	mesin sealer	sealing machine
+灌装机	guan zhuang ji	2	mesin pengisi	filling machine
+贴标机	tie biao ji	2	mesin label	labeling machine
+搅拌机	jiao ban ji	2	mesin pengaduk	mixer
+粉碎机	fen sui ji	2	mesin penghancur	crusher
+压路机	ya lu ji	2	mesin gilas	road roller
+挖掘机	wa jue ji	2	ekskavator	excavator
+装载机	zhuang zai ji	2	wheel loader	loader
+推土机	tui tu ji	2	buldoser	bulldozer
+叉车	cha che	2	forklift	forklift
+起重机	qi zhong ji	2	crane	crane
+吊车	diao che	2	derek	crane
+塔吊	ta diao	2	tower crane	tower crane
+升降机	sheng jiang ji	2	lift	elevator
+传送带	chuan song dai	2	ban berjalan	conveyor belt
+输送机	shu song ji	2	konveyor	conveyor
+发电机	fa dian ji	2	generator	generator
+柴油发电机	chai you fa dian ji	2	genset diesel	diesel generator
+发电机组	fa dian ji zu	2	genset	generator set
+变压器	bian ya qi	2	trafo	transformer
+配电柜	pei dian gui	2	panel listrik	distribution cabinet
+控制柜	kong zhi gui	2	panel kontrol	control cabinet
+断路器	duan lu qi	2	pemutus sirkuit	circuit breaker
+接触器	jie chu qi	2	kontaktor	contactor
+继电器	ji dian qi	2	relai	relay
+变频器	bian pin qi	2	inverter	frequency inverter
+电机	dian ji	2	motor listrik	electric motor
+马达	ma da	2	motor	motor
+减速机	jian su ji	2	gearbox	gear reducer
+齿轮	chi lun	2	roda gigi	gear
+轴承	zhou cheng	2	bantalan	bearing
+联轴器	lian zhou qi	2	kopling	coupling
+皮带	pi dai	2	sabuk / belt	belt
+链条	lian tiao	2	rantai	chain
+弹簧	tan huang	2	pegas	spring
+螺丝	luo si	2	sekrup	screw
+螺母	luo mu	2	mur	nut
+螺栓	luo shuan	2	baut	bolt
+垫圈	dian juan	2	ring / washer	washer
+铆钉	mao ding	2	paku keling	rivet
+膨胀螺丝	peng zhang luo si	2	dynabolt	expansion bolt
+自攻螺丝	zi gong luo si	2	sekrup self-tapping	self-tapping screw
+六角螺栓	liu jiao luo shuan	2	baut hex	hex bolt
+内六角	nei liu jiao	2	baut L / hex socket	hex socket
+销钉	xiao ding	2	pin	pin
+卡簧	ka huang	2	snap ring	circlip
+阀门	fa men	2	katup	valve
+球阀	qiu fa	2	ball valve	ball valve
+闸阀	zha fa	2	gate valve	gate valve
+截止阀	jie zhi fa	2	globe valve	globe valve
+止回阀	zhi hui fa	2	katup searah	check valve
+安全阀	an quan fa	2	katup pengaman	safety valve
+电磁阀	dian ci fa	2	solenoid valve	solenoid valve
+管件	guan jian	2	fitting pipa	pipe fittings
+法兰	fa lan	2	flensa	flange
+弯头	wan tou	2	elbow	elbow
+三通	san tong	2	tee	tee
+异径管	yi jing guan	2	reducer	reducer
+管道	guan dao	2	pipa	pipeline
+钢管	gang guan	2	pipa baja	steel pipe
+无缝管	wu feng guan	2	pipa seamless	seamless pipe
+焊管	han guan	2	pipa las	welded pipe
+镀锌管	du xin guan	2	pipa galvanis	galvanized pipe
+不锈钢管	bu xiu gang guan	2	pipa stainless	stainless steel pipe
+钢板	gang ban	2	plat baja	steel plate
+钢卷	gang juan	2	gulungan baja	steel coil
+钢筋	gang jin	2	besi beton	rebar
+角钢	jiao gang	2	besi siku	angle steel
+槽钢	cao gang	2	baja kanal	channel steel
+工字钢	gong zi gang	2	baja IWF	I-beam
+方管	fang guan	2	pipa kotak	square tube
+圆钢	yuan gang	2	besi bulat	round bar
+线材	xian cai	2	kawat baja	wire rod
+镀锌板	du xin ban	2	plat galvanis	galvanized sheet
+彩钢板	cai gang ban	2	plat warna	color steel sheet
+不锈钢	bu xiu gang	2	stainless steel	stainless steel
+碳钢	tan gang	2	baja karbon	carbon steel
+合金钢	he jin gang	2	baja paduan	alloy steel
+铝合金	lv he jin	2	paduan aluminium	aluminum alloy
+铝型材	lv xing cai	2	profil aluminium	aluminum profile
+铝板	lv ban	2	plat aluminium	aluminum plate
+铜管	tong guan	2	pipa tembaga	copper pipe
+铜排	tong pai	2	busbar tembaga	copper busbar
+铸件	zhu jian	2	coran	casting
+锻件	duan jian	2	tempa	forging
+冲压件	chong ya jian	2	komponen stamping	stamped parts
+机加工件	ji jia gong jian	2	komponen mesin	machined parts
+焊接件	han jie jian	2	komponen las	welded parts
+非标件	fei biao jian	2	komponen non-standar	non-standard parts
+定制件	ding zhi jian	2	komponen custom	custom parts
+图纸	tu zhi	2	gambar teknik	drawing
+工程图	gong cheng tu	2	gambar kerja	engineering drawing
+公差	gong cha	2	toleransi	tolerance
+精度	jing du	2	presisi	precision
+表面处理	biao mian chu li	2	perlakuan permukaan	surface treatment
+镀锌	du xin	2	galvanis	galvanizing
+热镀锌	re du xin	2	galvanis celup panas	hot-dip galvanizing
+电镀	dian du	2	pelapisan listrik	electroplating
+喷漆	pen qi	2	pengecatan	painting
+喷粉	pen fen	2	powder coating	powder coating
+烤漆	kao qi	2	cat bakar	baking paint
+防锈	fang xiu	2	anti karat	rust proof
+发黑	fa hei	2	blackening	blackening
+抛光	pao guang	2	poles	polishing
+电缆	dian lan	2	kabel	cable
+电线	dian xian	2	kabel listrik	electric wire
+护套线	hu tao xian	2	kabel NYM	sheathed cable
+光纤	guang xian	2	serat optik	optical fiber
+网线	wang xian	2	kabel LAN	network cable
+插头	cha tou	2	steker	plug
+插座	cha zuo	2	stopkontak	socket
+开关	kai guan	2	saklar	switch
+灯具	deng ju	2	lampu	lighting fixture
+灯管	deng guan	2	lampu tabung	tube light
+灯泡	deng pao	2	bohlam	light bulb
+路灯	lu deng	2	lampu jalan	street light
+投光灯	tou guang deng	2	lampu sorot	floodlight
+太阳能板	tai yang neng ban	2	panel surya	solar panel
+光伏板	guang fu ban	2	panel surya	PV panel
+逆变器	ni bian qi	2	inverter	inverter
+蓄电池	xu dian chi	2	aki	battery
+锂电池	li dian chi	2	baterai lithium	lithium battery
+储能柜	chu neng gui	2	lemari penyimpan energi	energy storage cabinet
+充电桩	chong dian zhuang	2	stasiun pengisian	charging pile
+空压机	kong ya ji	2	kompresor udara	air compressor
+压缩机	ya suo ji	2	kompresor	compressor
+水泵	shui beng	2	pompa air	water pump
+真空泵	zhen kong beng	2	pompa vakum	vacuum pump
+离心泵	li xin beng	2	pompa sentrifugal	centrifugal pump
+潜水泵	qian shui beng	2	pompa celup	submersible pump
+风机	feng ji	2	blower	fan
+冷却塔	leng que ta	2	menara pendingin	cooling tower
+锅炉	guo lu	2	boiler	boiler
+换热器	huan re qi	2	penukar panas	heat exchanger
+冷水机	leng shui ji	2	chiller	chiller
+空调	kong tiao	2	AC	air conditioner
+中央空调	zhong yang kong tiao	2	AC sentral	central air conditioner
+冷库	leng ku	2	ruang pendingin	cold room
+压力表	ya li biao	2	alat ukur tekanan	pressure gauge
+温度计	wen du ji	2	termometer	thermometer
+传感器	chuan gan qi	2	sensor	sensor
+流量计	liu liang ji	2	flow meter	flow meter
+触摸屏	chu mo ping	2	layar sentuh	touch screen
+人机界面	ren ji jie mian	2	HMI	HMI
+安装	an zhuang	2	pemasangan	installation
+调试	tiao shi	2	uji coba / commissioning	commissioning
+试机	shi ji	2	uji coba mesin	test run
+验收	yan shou	2	serah terima / akseptasi	acceptance
+培训	pei xun	2	pelatihan	training
+售后服务	shou hou fu wu	2	layanan purna jual	after-sales service
+备件	bei jian	2	suku cadang	spare parts
+易损件	yi sun jian	2	komponen aus	wearing parts
+配件	pei jian	2	aksesori / suku cadang	accessories / parts
+说明书	shuo ming shu	2	buku manual	manual
+操作手册	cao zuo shou ce	2	buku panduan	operation manual
+质保书	zhi bao shu	2	sertifikat garansi	warranty certificate
+材质证明	cai zhi zheng ming	2	sertifikat material	material certificate
+出厂检验	chu chang jian yan	2	inspeksi pabrik	factory inspection

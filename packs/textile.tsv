@@ -1,0 +1,145 @@
+# pack id=textile name=纺织服装 version=1
+# 来源：自行整理（印尼语/英语对照由 AI 生成，抽查）；无第三方授权限制。
+# 词	拼音	档位	印尼语	英语
+成衣	cheng yi	2	pakaian jadi	garments
+面料	mian liao	2	kain / bahan	fabric
+坯布	pi bu	2	kain mentah	greige fabric
+辅料	fu liao	2	aksesori / bahan pelengkap	trims / accessories
+克重	ke zhong	2	berat per meter persegi (GSM)	GSM (fabric weight)
+门幅	men fu	2	lebar kain	fabric width
+缩水率	suo shui lv	2	tingkat penyusutan	shrinkage rate
+色牢度	se lao du	2	ketahanan warna	color fastness
+起球	qi qiu	2	kain berbulu / pilling	pilling
+掉色	diao se	2	luntur	color bleeding
+褪色	tui shai	2	pudar	fading
+色差	se cha	2	perbedaan warna	color difference
+缸差	gang cha	2	beda lot warna	dye lot variation
+大货	da huo	2	produksi massal	bulk production
+大货样	da huo yang	2	sampel produksi	production sample
+产前样	chan qian yang	2	sampel pra-produksi	pre-production sample
+头样	tou yang	2	sampel pertama	first sample
+修改样	xiu gai yang	2	sampel revisi	revised sample
+确认样	que ren yang	2	sampel konfirmasi	approval sample
+封样	feng yang	2	sampel segel	sealed sample
+色卡	se ka	2	kartu warna	color card
+色号	se hao	2	kode warna	color code
+潘通色号	pan tong se hao	2	kode warna Pantone	Pantone code
+印花	yin hua	2	sablon / cetak motif	printing
+数码印花	shu ma yin hua	2	print digital	digital printing
+刺绣	ci xiu	2	bordir	embroidery
+绣花	xiu hua	2	bordir	embroidery
+烫钻	tang zuan	2	hot fix	rhinestone
+水洗	shui xi	2	dicuci / washing	wash
+石洗	shi xi	2	stone wash	stone wash
+酵素洗	jiao su xi	2	enzyme wash	enzyme wash
+砂洗	sha xi	2	sand wash	sand wash
+染色	ran se	2	pencelupan	dyeing
+后整理	hou zheng li	2	finishing	finishing
+防水	fang shui	2	tahan air	waterproof
+防风	fang feng	2	tahan angin	windproof
+吸湿排汗	xi shi pai han	2	menyerap keringat	moisture wicking
+弹力	tan li	2	elastis	stretch
+纯棉	chun mian	2	katun 100%	100% cotton
+精梳棉	jing shu mian	2	katun combed	combed cotton
+针织	zhen zhi	2	rajut	knit
+梭织	suo zhi	2	tenun	woven
+平纹	ping wen	2	plain weave	plain weave
+斜纹	xie wen	2	twill	twill
+卫衣	wei yi	2	hoodie / sweater	sweatshirt
+连帽卫衣	lian mao wei yi	2	hoodie	hoodie
+衬衫	chen shan	2	kemeja	shirt
+外套	wai tao	2	jaket	jacket
+夹克	jia ke	2	jaket	jacket
+羽绒服	yu rong fu	2	jaket bulu angsa	down jacket
+棉服	mian fu	2	jaket tebal	padded jacket
+风衣	feng yi	2	jaket mantel	trench coat
+牛仔裤	niu zai ku	2	jeans	jeans
+休闲裤	xiu xian ku	2	celana kasual	casual pants
+运动裤	yun dong ku	2	celana olahraga	sweatpants
+短裤	duan ku	2	celana pendek	shorts
+裙子	qun zi	2	rok	skirt
+连衣裙	lian yi qun	2	gaun / dress	dress
+西装	xi zhuang	2	jas	suit
+校服	xiao fu	2	seragam sekolah	school uniform
+工作服	gong zuo fu	2	seragam kerja	work uniform
+制服	zhi fu	2	seragam	uniform
+工装	gong zhuang	2	pakaian kerja	workwear
+泳衣	yong yi	2	baju renang	swimwear
+内衣	nei yi	2	pakaian dalam	underwear
+文胸	wen xiong	2	bra	bra
+秋衣	qiu yi	2	baju dalam hangat	thermal top
+睡衣	shui yi	2	piyama	pajamas
+童装	tong zhuang	2	pakaian anak	children's clothing
+婴儿装	ying er zhuang	2	pakaian bayi	baby clothes
+男装	nan zhuang	2	pakaian pria	menswear
+女装	nv zhuang	2	pakaian wanita	womenswear
+穆斯林服装	mu si lin fu zhuang	2	busana muslim	muslim wear
+头巾	tou jin	2	hijab	hijab
+罩袍	zhao pao	2	gamis	abaya
+长袍	chang pao	2	gamis	long robe
+纱笼	sha long	2	sarung	sarong
+印尼蜡染	yin ni la ran	2	batik	batik
+蜡染	la ran	2	batik	batik
+码数	ma shu	2	ukuran	size
+尺码表	chi ma biao	2	tabel ukuran	size chart
+均码	jun ma	2	ukuran all size	free size
+加大码	jia da ma	2	ukuran besar	plus size
+小码	xiao ma	2	ukuran kecil	small size
+中码	zhong ma	2	ukuran sedang	medium size
+大码	da ma	2	ukuran besar	large size
+特大码	te da ma	2	extra large	extra large
+版型	ban xing	2	potongan / pola	fit / pattern
+纸样	zhi yang	2	pola	pattern
+打版	da ban	2	buat pola	pattern making
+放码	fang ma	2	grading	grading
+排料	pai liao	2	marker	marker making
+裁剪	cai jian	2	potong	cutting
+车缝	che feng	2	jahit	sewing
+缝制	feng zhi	2	menjahit	sewing
+锁边	suo bian	2	obras	overlock
+包边	bao bian	2	bias	binding
+走线	zou xian	2	jahitan	stitching
+针距	zhen ju	2	jarak jahitan	stitch density
+线头	xian tou	2	benang lepas	loose thread
+跳线	tiao xian	2	jahitan loncat	skipped stitch
+断线	duan xian	2	benang putus	broken thread
+漏针	lou zhen	2	jahitan terlewat	missed stitch
+污渍	wu zi	2	noda	stain
+破洞	po dong	2	bolong	hole
+色渍	se zi	2	noda warna	color stain
+油渍	you zi	2	noda minyak	oil stain
+整烫	zheng tang	2	setrika	pressing
+包装	bao zhuang	2	kemasan	packing
+单件包装	dan jian bao zhuang	2	kemasan satuan	individual packing
+胶袋	jiao dai	2	plastik kemasan	poly bag
+挂牌	gua pai	2	label gantung	hang tag
+吊牌	diao pai	2	label gantung	hang tag
+洗水唛	xi shui ma	2	label cuci	care label
+主唛	zhu ma	2	label utama	main label
+尺码唛	chi ma ma	2	label ukuran	size label
+成分唛	cheng fen ma	2	label komposisi	composition label
+产地唛	chan di ma	2	label made in	origin label
+条形码	tiao xing ma	2	barcode	barcode
+拉链	la lian	2	resleting	zipper
+纽扣	niu kou	2	kancing	button
+子母扣	zi mu kou	2	kancing jepret	snap button
+魔术贴	mo shu tie	2	velcro	velcro
+松紧带	song jin dai	2	karet	elastic band
+织带	zhi dai	2	pita tenun	webbing
+缝纫线	feng ren xian	2	benang jahit	sewing thread
+衬布	chen bu	2	pelapis	interlining
+里布	li bu	2	furing	lining
+肩带	jian dai	2	tali bahu	shoulder strap
+领口	ling kou	2	kerah	neckline
+袖口	xiu kou	2	lengan	cuff
+下摆	xia bai	2	ujung bawah	hem
+口袋	kou dai	2	saku	pocket
+腰围	yao wei	2	lingkar pinggang	waist
+胸围	xiong wei	2	lingkar dada	chest
+肩宽	jian kuan	2	lebar bahu	shoulder width
+衣长	yi chang	2	panjang baju	length
+袖长	xiu chang	2	panjang lengan	sleeve length
+裤长	ku chang	2	panjang celana	pants length
+臀围	tun wei	2	lingkar pinggul	hip
+公差	gong cha	2	toleransi	tolerance
+抽检	chou jian	2	inspeksi sampel	random inspection

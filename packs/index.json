@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "trade-core",
+   "name": "外贸通用",
+   "desc": "外贸、物流、单证、付款、质量、聊天口语，中印地名与银行",
+   "version": 1,
+   "words": 1594,
+   "size": 41665,
+   "sha256": "36fa642ba66a097a04f1d0e2fa31725e0b264e6b73042a1163c0175e8b2ad1f9",
+   "file": "trade-core.tsv"
+  },
+  {
+   "id": "textile",
+   "name": "纺织服装",
+   "desc": "面料、工艺、尺码、辅料、验货",
+   "version": 1,
+   "words": 142,
+   "size": 6116,
+   "sha256": "23169dac6c20af481798cf3d5a24bc3cf0e15a81ee99c7a3fdd5b4eb64398406",
+   "file": "textile.tsv"
+  },
+  {
+   "id": "food",
+   "name": "食品农产品",
+   "desc": "食品、农产品、香料、海产、认证",
+   "version": 1,
+   "words": 166,
+   "size": 7252,
+   "sha256": "65bf96d7be699f381d9fc055a71d0d801425013365031fc58103a8b7b4162741",
+   "file": "food.tsv"
+  },
+  {
+   "id": "machinery",
+   "name": "机械五金电气",
+   "desc": "机床、五金、管阀、电气、光伏、安装售后",
+   "version": 1,
+   "words": 182,
+   "size": 8662,
+   "sha256": "9b534ca6bea0b1aa03de4773f7d2d63719167c576e4f20bacdba7997611740fa",
+   "file": "machinery.tsv"
+  }
+ ]
+}

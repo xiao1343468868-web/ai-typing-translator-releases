@@ -1,0 +1,1597 @@
+# pack id=trade-core name=外贸通用 version=1
+# 来源：自行整理（印尼语/英语对照由 AI 生成，抽查）；无第三方授权限制。
+# 词	拼音	档位	印尼语	英语
+起订量	qi ding liang	2		
+最小起订量	zui xiao qi ding liang	2		
+现货	xian huo	2		
+期货	qi huo	2		
+库存	ku cun	2		
+报价	bao jia	2		
+报价单	bao jia dan	2		
+形式发票	xing shi fa piao	2		
+商业发票	shang ye fa piao	2		
+增值税发票	zeng zhi shui fa piao	2		
+专用发票	zhuan yong fa piao	2		
+样品	yang pin	2		
+样品费	yang pin fei	2		
+打样	da yang	2		
+大货	da huo	2		
+头样	tou yang	2		
+产前样	chan qian yang	2		
+确认样	que ren yang	2		
+订单	ding dan	2		
+下单	xia dan	2		
+下订单	xia ding dan	2		
+改单	gai dan	2		
+取消订单	qu xiao ding dan	2		
+加急	jia ji	2		
+加急单	jia ji dan	2		
+补单	bu dan	2		
+返单	fan dan	2		
+首单	shou dan	2		
+试单	shi dan	2		
+小单	xiao dan	2		
+大单	da dan	2		
+批量	pi liang	2		
+小批量	xiao pi liang	2		
+折扣	zhe kou	2		
+优惠价	you hui jia	2		
+特价	te jia	2		
+最低价	zui di jia	2		
+出厂价	chu chang jia	2		
+到岸价	dao an jia	2		
+离岸价	li an jia	2		
+含税价	han shui jia	2		
+不含税	bu han shui	2		
+含运费	han yun fei	2		
+不含运费	bu han yun fei	2		
+单价	dan jia	2		
+总价	zong jia	2		
+货款	huo kuan	2		
+预付款	yu fu kuan	2		
+定金	ding jin	2		
+订金	ding jin	2		
+尾款	wei kuan	2		
+余款	yu kuan	2		
+账期	zhang qi	2		
+月结	yue jie	2		
+对公账户	dui gong zhang hu	2		
+对私账户	dui si zhang hu	2		
+订货	ding huo	2		
+订购	ding gou	2		
+预订	yu ding	2		
+订柜	ding gui	2		
+订舱	ding cang	2		
+订一个柜	ding yi ge gui	2		
+订两个柜	ding liang ge gui	2		
+订三个柜	ding san ge gui	2		
+下一个柜	xia yi ge gui	2		
+货代	huo dai	2		
+货运代理	huo yun dai li	2		
+舱位	cang wei	2		
+拼柜	pin gui	2		
+拼箱	pin xiang	2		
+整柜	zheng gui	2		
+整箱	zheng xiang	2		
+散货	san huo	2		
+集装箱	ji zhuang xiang	2		
+货柜	huo gui	2		
+柜号	gui hao	2		
+封条号	feng tiao hao	2		
+封条	feng tiao	2		
+铅封	qian feng	2		
+二十尺柜	er shi chi gui	2		
+四十尺柜	si shi chi gui	2		
+四十尺高柜	si shi chi gao gui	2		
+二十尺	er shi chi	2		
+四十尺	si shi chi	2		
+高柜	gao gui	2		
+小柜	xiao gui	2		
+大柜	da gui	2		
+一个柜	yi ge gui	2		
+两个柜	liang ge gui	2		
+三个柜	san ge gui	2		
+四个柜	si ge gui	2		
+五个柜	wu ge gui	2		
+六个柜	liu ge gui	2		
+十个柜	shi ge gui	2		
+几个柜	ji ge gui	2		
+一个柜能装	yi ge gui neng zhuang	2		
+能装多少	neng zhuang duo shao	2		
+装多少	zhuang duo shao	2		
+每箱装	mei xiang zhuang	2		
+装柜	zhuang gui	2		
+拖柜	tuo gui	2		
+拖车	tuo che	2		
+提柜	ti gui	2		
+还柜	huan gui	2		
+柜型	gui xing	2		
+海运	hai yun	2		
+空运	kong yun	2		
+陆运	lu yun	2		
+快递	kuai di	2		
+国际快递	guo ji kuai di	2		
+海运费	hai yun fei	2		
+空运费	kong yun fei	2		
+运费	yun fei	2		
+到付	dao fu	2		
+运输	yun shu	2		
+运输时间	yun shu shi jian	2		
+船期	chuan qi	2		
+开船	kai chuan	2		
+开船日期	kai chuan ri qi	2		
+截关	jie guan	2		
+截仓	jie cang	2		
+截单	jie dan	2		
+船公司	chuan gong si	2		
+船名	chuan ming	2		
+航次	hang ci	2		
+航线	hang xian	2		
+改航线	gai hang xian	2		
+靠港	kao gang	2		
+靠泊	kao bo	2		
+码头	ma tou	2		
+港口	gang kou	2		
+目的港	mu di gang	2		
+起运港	qi yun gang	2		
+装货港	zhuang huo gang	2		
+卸货港	xie huo gang	2		
+中转	zhong zhuan	2		
+转运	zhuan yun	2		
+直达	zhi da	2		
+延误	yan wu	2		
+滞港	zhi gang	2		
+滞箱费	zhi xiang fei	2		
+滞期费	zhi qi fei	2		
+堆存费	dui cun fei	2		
+提单	ti dan	2		
+海运提单	hai yun ti dan	2		
+电放	dian fang	2		
+电放提单	dian fang ti dan	2		
+正本提单	zheng ben ti dan	2		
+装箱单	zhuang xiang dan	2		
+箱单	xiang dan	2		
+原产地证	yuan chan di zheng	2		
+产地证	chan di zheng	2		
+产地证书	chan di zheng shu	2		
+商检	shang jian	2		
+商检证书	shang jian zheng shu	2		
+熏蒸	xun zheng	2		
+熏蒸证书	xun zheng zheng shu	2		
+保险单	bao xian dan	2		
+货运险	huo yun xian	2		
+报关	bao guan	2		
+报关行	bao guan hang	2		
+报关单	bao guan dan	2		
+清关	qing guan	2		
+清关资料	qing guan zi liao	2		
+海关	hai guan	2		
+关税	guan shui	2		
+税率	shui lv	2		
+进口	jin kou	2		
+出口	chu kou	2		
+进口许可证	jin kou xu ke zheng	2		
+出口资质	chu kou zi zhi	2		
+海关编码	hai guan bian ma	2		
+完税	wan shui	2		
+扣货	kou huo	2		
+查验	cha yan	2		
+卸货	xie huo	2		
+装船	zhuang chuan	2		
+装货	zhuang huo	2		
+收货	shou huo	2		
+到货	dao huo	2		
+货到	huo dao	2		
+货到付款	huo dao fu kuan	2		
+到港	dao gang	2		
+货物	huo wu	2		
+货期	huo qi	2		
+发货	fa huo	2		
+补发	bu fa	2		
+重发	chong fa	2		
+发错货	fa cuo huo	2		
+少货	shao huo	2		
+漏发	lou fa	2		
+这票货	zhe piao huo	2		
+这批货	zhe pi huo	2		
+一票货	yi piao huo	2		
+出厂	chu chang	2		
+出货	chu huo	2		
+赶货	gan huo	2		
+赶工	gan gong	2		
+加班	jia ban	2		
+排期	pai qi	2		
+生产排期	sheng chan pai qi	2		
+产能	chan neng	2		
+工期	gong qi	2		
+交期	jiao qi	2		
+交货期	jiao huo qi	2		
+交货	jiao huo	2		
+验货	yan huo	2		
+验厂	yan chang	2		
+品检	pin jian	2		
+质检	zhi jian	2		
+验货报告	yan huo bao gao	2		
+第三方验货	di san fang yan huo	2		
+次品	ci pin	2		
+瑕疵	xia ci	2		
+破损	po sun	2		
+色差	se cha	2		
+尺寸公差	chi cun gong chai	2		
+公差	gong cha	2		
+毫米	hao mi	2		
+厘米	li mi	2		
+立方	li fang	2		
+公斤	gong jin	2		
+毛重	mao zhong	2		
+净重	jing zhong	2		
+体积	ti ji	2		
+材质	cai zhi	2		
+材料	cai liao	2		
+不锈钢	bu xiu gang	2		
+镀锌	du xin	2		
+表面处理	biao mian chu li	2		
+厚度	hou du	2		
+宽度	kuan du	2		
+长度	chang du	2		
+规格	gui ge	2		
+规格书	gui ge shu	2		
+图纸	tu zhi	2		
+工艺	gong yi	2		
+模具	mu ju	2		
+开模	kai mu	2		
+模具费	mu ju fei	2		
+大货生产	da huo sheng chan	2		
+开始生产	kai shi sheng chan	2		
+生产线	sheng chan xian	2		
+原料	yuan liao	2		
+包装	bao zhuang	2		
+包装箱	bao zhuang xiang	2		
+外箱	wai xiang	2		
+内盒	nei he	2		
+唛头	ma tou	2		
+标签	biao qian	2		
+贴标	tie biao	2		
+说明书	shuo ming shu	2		
+铭牌	ming pai	2		
+托盘	tuo pan	2		
+打托	da tuo	2		
+叉车	cha che	2		
+电汇	dian hui	2		
+汇款	hui kuan	2		
+汇率	hui lv	2		
+信用证	xin yong zheng	2		
+付款	fu kuan	2		
+收款	shou kuan	2		
+到账	dao zhang	2		
+钱到账	qian dao zhang	2		
+转账	zhuan zhang	2		
+银行	yin hang	2		
+银行回单	yin hang hui dan	2		
+回单	hui dan	2		
+水单	shui dan	2		
+手续费	shou xu fei	2		
+开户行	kai hu hang	2		
+账号	zhang hao	2		
+收款人	shou kuan ren	2		
+对账	dui zhang	2		
+对账单	dui zhang dan	2		
+账单	zhang dan	2		
+欠款	qian kuan	2		
+结清	jie qing	2		
+付清	fu qing	2		
+赔偿	pei chang	2		
+退款	tui kuan	2		
+退货	tui huo	2		
+换货	huan huo	2		
+索赔	suo pei	2		
+投诉	tou su	2		
+合同	he tong	2		
+签合同	qian he tong	2		
+签字盖章	qian zi gai zhang	2		
+盖章	gai zhang	2		
+条款	tiao kuan	2		
+补充协议	bu chong xie yi	2		
+独家代理	du jia dai li	2		
+区域保护	qu yu bao hu	2		
+代理商	dai li shang	2		
+经销商	jing xiao shang	2		
+雅加达	ya jia da	2		
+泗水	si shui	2		
+三宝垄	san bao long	2		
+万隆	wan long	2		
+棉兰	mian lan	2		
+巴厘岛	ba li dao	2		
+日惹	ri re	2		
+望加锡	wang jia xi	2		
+巨港	ju gang	2		
+丹戎不碌	dan jiao bu lu	2		
+丹戎布碌	dan rong bu lu	2		
+印尼	yin ni	2		
+印尼语	yin ni yu	2		
+印尼盾	yin ni dun	2		
+印尼客户	yin ni ke hu	2		
+当地	dang di	2		
+接机	jie ji	2		
+送机	song ji	2		
+出差	chu chai	2		
+拜访	bai fang	2		
+工厂参观	gong chang can guan	2		
+参观	can guan	2		
+会议记录	hui yi ji lu	2		
+稍后	shao hou	2		
+回电话	hui dian hua	2		
+转告	zhuan gao	2		
+苏腊巴亚	su la ba ya	2		
+泗水港	si shui gang	2		
+雅加达港	ya jia da gang	2		
+丹戎不碌港	dan jiao bu lu gang	2		
+勿拉湾	wu la wan	2		
+巴淡岛	ba dan dao	2		
+苏门答腊	su men da la	2		
+爪哇岛	zhao wa dao	2		
+加里曼丹	jia li man dan	2		
+苏拉威西	su la wei xi	2		
+西爪哇	xi zhao wa	2		
+东爪哇	dong zhao wa	2		
+中爪哇	zhong zhao wa	2		
+万丹	wan dan	2		
+茂物	mao wu	2		
+勿加泗	wu jia si	2		
+井里汶	jing li wen	2		
+三宝垄港	san bao long gang	2		
+马辰	ma chen	2		
+坤甸	kun dian	2		
+巴厘巴板	ba li ba ban	2		
+泗水市	si shui shi	2		
+印度尼西亚	yin du ni xi ya	2		
+东南亚	dong nan ya	2		
+东盟	dong meng	2		
+新加坡	xin jia po	2		
+马来西亚	ma lai xi ya	2		
+越南	yue nan	2		
+泰国	tai guo	2		
+菲律宾	fei lv bin	2		
+印尼海关	yin ni hai guan	2		
+印尼标准	yin ni biao zhun	2		
+清真认证	qing zhen ren zheng	2		
+清真	qing zhen	2		
+卫生证书	wei sheng zheng shu	2		
+印尼语标签	yin ni yu biao qian	2		
+中国银行	zhong guo yin hang	2		
+工商银行	gong shang yin hang	2		
+建设银行	jian she yin hang	2		
+农业银行	nong ye yin hang	2		
+印尼银行	yin ni yin hang	2		
+中亚银行	zhong ya yin hang	2		
+曼迪利银行	man di li yin hang	2		
+阿里巴巴	a li ba ba	2		
+微信支付	wei xin zhi fu	2		
+支付宝	zhi fu bao	2		
+柜子	gui zi	2		
+掏柜	tao gui	2		
+拆柜	chai gui	2		
+甩柜	shuai gui	2		
+爆柜	bao gui	2		
+铁路运输	tie lu yun shu	2		
+专线	zhuan xian	2		
+门到门	men dao men	2		
+港到港	gang dao gang	2		
+离港	li gang	2		
+开舱	kai cang	2		
+放舱	fang cang	2		
+退舱	tui cang	2		
+船东	chuan dong	2		
+双清	shuang qing	2		
+包税	bao shui	2		
+包清关	bao qing guan	2		
+包税到门	bao shui dao men	2		
+转口	zhuan kou	2		
+再出口	zai chu kou	2		
+退税	tui shui	2		
+出口退税	chu kou tui shui	2		
+免税	mian shui	2		
+增值税	zeng zhi shui	2		
+消费税	xiao fei shui	2		
+商品编码	shang pin bian ma	2		
+税号	shui hao	2		
+归类	gui lei	2		
+放行	fang xing	2		
+码头费	ma tou fei	2		
+文件费	wen jian fei	2		
+操作费	cao zuo fei	2		
+装卸费	zhuang xie fei	2		
+拖车费	tuo che fei	2		
+仓储费	cang chu fei	2		
+燃油附加费	ran you fu jia fei	2		
+旺季附加费	wang ji fu jia fei	2		
+中转港	zhong zhuan gang	2		
+直航	zhi hang	2		
+装运	zhuang yun	2		
+卸船	xie chuan	2		
+提货	ti huo	2		
+提货单	ti huo dan	2		
+副本提单	fu ben ti dan	2		
+海运单	hai yun dan	2		
+空运单	kong yun dan	2		
+运单	yun dan	2		
+运单号	yun dan hao	2		
+追踪号	zhui zong hao	2		
+货运单号	huo yun dan hao	2		
+二十英尺	er shi ying chi	2		
+四十英尺	si shi ying chi	2		
+冷藏柜	leng cang gui	2		
+开顶柜	kai ding gui	2		
+平板柜	ping ban gui	2		
+冷柜	leng gui	2		
+封号	feng hao	2		
+箱号	xiang hao	2		
+立方米	li fang mi	2		
+千克	qian ke	2		
+公吨	gong dun	2		
+件数	jian shu	2		
+箱数	xiang shu	2		
+木托盘	mu tuo pan	2		
+纸箱	zhi xiang	2		
+包装袋	bao zhuang dai	2		
+包装盒	bao zhuang he	2		
+箱唛	xiang ma	2		
+侧唛	ce ma	2		
+正唛	zheng ma	2		
+发票	fa piao	2		
+预开发票	yu kai fa piao	2		
+税票	shui piao	2		
+销售合同	xiao shou he tong	2		
+采购合同	cai gou he tong	2		
+合同号	he tong hao	2		
+订单号	ding dan hao	2		
+翻单	fan dan	2		
+急单	ji dan	2		
+样单	yang dan	2		
+批次	pi ci	2		
+生产货	sheng chan huo	2		
+备货	bei huo	2		
+缺货	que huo	2		
+断货	duan huo	2		
+清仓	qing cang	2		
+尾货	wei huo	2		
+库存货	ku cun huo	2		
+有货	you huo	2		
+没货	mei huo	2		
+出货期	chu huo qi	2		
+工厂价	gong chang jia	2		
+成本加运费	cheng ben jia yun fei	2		
+成本保险加运费	cheng ben bao xian jia yun fei	2		
+装运港船上交货	zhuang yun gang chuan shang jiao huo	2		
+目的港交货	mu di gang jiao huo	2		
+门到门价	men dao men jia	2		
+询价	xun jia	2		
+询盘	xun pan	2		
+回盘	hui pan	2		
+还价	huan jia	2		
+议价	yi jia	2		
+讲价	jiang jia	2		
+砍价	kan jia	2		
+降价	jiang jia	2		
+涨价	zhang jia	2		
+调价	tiao jia	2		
+底价	di jia	2		
+不含税价	bu han shui jia	2		
+货值	huo zhi	2		
+预付	yu fu	2		
+首付款	shou fu kuan	2		
+全款	quan kuan	2		
+结汇	jie hui	2		
+结算	jie suan	2		
+信汇	xin hui	2		
+汇票	hui piao	2		
+本票	ben piao	2		
+支票	zhi piao	2		
+托收	tuo shou	2		
+即期信用证	ji qi xin yong zheng	2		
+远期信用证	yuan qi xin yong zheng	2		
+开证	kai zheng	2		
+开证行	kai zheng hang	2		
+通知行	tong zhi hang	2		
+议付	yi fu	2		
+议付行	yi fu hang	2		
+承兑	cheng dui	2		
+保函	bao han	2		
+赊销	she xiao	2		
+月结三十天	yue jie san shi tian	2		
+见提单付款	jian ti dan fu kuan	2		
+付款条件	fu kuan tiao jian	2		
+付款方式	fu kuan fang shi	2		
+付款期限	fu kuan qi xian	2		
+付款证明	fu kuan zheng ming	2		
+银行水单	yin hang shui dan	2		
+银行流水	yin hang liu shui	2		
+银行手续费	yin hang shou xu fei	2		
+美金	mei jin	2		
+美元	mei yuan	2		
+人民币	ren min bi	2		
+欧元	ou yuan	2		
+报盘	bao pan	2		
+有效期	you xiao qi	2		
+报价有效期	bao jia you xiao qi	2		
+优惠	you hui	2		
+批发价	pi fa jia	2		
+零售价	ling shou jia	2		
+样品单	yang pin dan	2		
+封样	feng yang	2		
+大货样	da huo yang	2		
+色卡	se ka	2		
+色样	se yang	2		
+样册	yang ce	2		
+画册	hua ce	2		
+目录册	mu lu ce	2		
+产品目录	chan pin mu lu	2		
+型号	xing hao	2		
+款式	kuan shi	2		
+款号	kuan hao	2		
+货号	huo hao	2		
+颜色	yan se	2		
+色号	se hao	2		
+尺寸	chi cun	2		
+尺码	chi ma	2		
+面料	mian liao	2		
+成分	cheng fen	2		
+克重	ke zhong	2		
+高度	gao du	2		
+重量	zhong liang	2		
+容量	rong liang	2		
+功率	gong lv	2		
+电压	dian ya	2		
+频率	pin lv	2		
+插头	cha tou	2		
+包装方式	bao zhuang fang shi	2		
+彩盒	cai he	2		
+彩箱	cai xiang	2		
+吊牌	diao pai	2		
+水洗标	shui xi biao	2		
+挂牌	gua pai	2		
+私人标签	si ren biao qian	2		
+贴牌	tie pai	2		
+代工	dai gong	2		
+代加工	dai jia gong	2		
+定制	ding zhi	2		
+定做	ding zuo	2		
+来样加工	lai yang jia gong	2		
+来图加工	lai tu jia gong	2		
+开版	kai ban	2		
+版费	ban fei	2		
+改版	gai ban	2		
+修改	xiu gai	2		
+改款	gai kuan	2		
+设计	she ji	2		
+设计图	she ji tu	2		
+设计稿	she ji gao	2		
+效果图	xiao guo tu	2		
+确认稿	que ren gao	2		
+打样费	da yang fei	2		
+订量	ding liang	2		
+加量	jia liang	2		
+减量	jian liang	2		
+增加订量	zeng jia ding liang	2		
+工厂	gong chang	2		
+厂家	chang jia	2		
+厂商	chang shang	2		
+制造商	zhi zao shang	2		
+生产商	sheng chan shang	2		
+供应商	gong ying shang	2		
+供货商	gong huo shang	2		
+贸易公司	mao yi gong si	2		
+外贸公司	wai mao gong si	2		
+总代理	zong dai li	2		
+分销商	fen xiao shang	2		
+批发商	pi fa shang	2		
+零售商	ling shou shang	2		
+采购商	cai gou shang	2		
+采购	cai gou	2		
+采购员	cai gou yuan	2		
+买家	mai jia	2		
+卖家	mai jia	2		
+客户	ke hu	2		
+老客户	lao ke hu	2		
+新客户	xin ke hu	2		
+终端客户	zhong duan ke hu	2		
+业务员	ye wu yuan	2		
+跟单	gen dan	2		
+跟单员	gen dan yuan	2		
+验货员	yan huo yuan	2		
+质检报告	zhi jian bao gao	2		
+检验	jian yan	2		
+检验报告	jian yan bao gao	2		
+检测	jian ce	2		
+检测报告	jian ce bao gao	2		
+测试报告	ce shi bao gao	2		
+合格证	he ge zheng	2		
+合格率	he ge lv	2		
+不良率	bu liang lv	2		
+次品率	ci pin lv	2		
+瑕疵品	xia ci pin	2		
+补货	bu huo	2		
+理赔	li pei	2		
+售后	shou hou	2		
+保修	bao xiu	2		
+质保	zhi bao	2		
+保修期	bao xiu qi	2		
+质保期	zhi bao qi	2		
+保险	bao xian	2		
+投保	tou bao	2		
+保单	bao dan	2		
+平安险	ping an xian	2		
+一切险	yi qie xian	2		
+战争险	zhan zheng xian	2		
+原产地证书	yuan chan di zheng shu	2		
+自由贸易协定	zi you mao yi xie ding	2		
+东盟自贸区	dong meng zi mao qu	2		
+中国东盟	zhong guo dong meng	2		
+一带一路	yi dai yi lu	2		
+健康证	jian kang zheng	2		
+卫生证	wei sheng zheng	2		
+熏蒸证	xun zheng zheng	2		
+植检证	zhi jian zheng	2		
+检疫证	jian yi zheng	2		
+检验检疫	jian yan jian yi	2		
+清真标志	qing zhen biao zhi	2		
+食品许可证	shi pin xu ke zheng	2		
+出口许可证	chu kou xu ke zheng	2		
+营业执照	ying ye zhi zhao	2		
+税务登记证	shui wu deng ji zheng	2		
+银行资信证明	yin hang zi xin zheng ming	2		
+授权书	shou quan shu	2		
+委托书	wei tuo shu	2		
+装运通知	zhuang yun tong zhi	2		
+装船通知	zhuang chuan tong zhi	2		
+装船单	zhuang chuan dan	2		
+装货单	zhuang huo dan	2		
+场站收据	chang zhan shou ju	2		
+大副收据	da fu shou ju	2		
+舱单	cang dan	2		
+舱单申报	cang dan shen bao	2		
+进口舱单	jin kou cang dan	2		
+申报表	shen bao biao	2		
+报关资料	bao guan zi liao	2		
+报关文件	bao guan wen jian	2		
+进口报关单	jin kou bao guan dan	2		
+出口报关单	chu kou bao guan dan	2		
+核销单	he xiao dan	2		
+退税单	tui shui dan	2		
+清单	qing dan	2		
+货物清单	huo wu qing dan	2		
+装运清单	zhuang yun qing dan	2		
+备货清单	bei huo qing dan	2		
+排产	pai chan	2		
+生产计划	sheng chan ji hua	2		
+生产周期	sheng chan zhou qi	2		
+生产进度	sheng chan jin du	2		
+加急费	jia ji fei	2		
+急件	ji jian	2		
+插单	cha dan	2		
+压货	ya huo	2		
+压单	ya dan	2		
+压价	ya jia	2		
+压款	ya kuan	2		
+拖款	tuo kuan	2		
+拖欠	tuo qian	2		
+催款	cui kuan	2		
+催货	cui huo	2		
+催单	cui dan	2		
+追款	zhui kuan	2		
+追货	zhui huo	2		
+延期	yan qi	2		
+推迟	tui chi	2		
+提前	ti qian	2		
+改期	gai qi	2		
+改船	gai chuan	2		
+赶船	gan chuan	2		
+错过船期	cuo guo chuan qi	2		
+漏装	lou zhuang	2		
+少装	shao zhuang	2		
+多装	duo zhuang	2		
+错发	cuo fa	2		
+错货	cuo huo	2		
+错标	cuo biao	2		
+错码	cuo ma	2		
+混装	hun zhuang	2		
+并柜	bing gui	2		
+合柜	he gui	2		
+拼货	pin huo	2		
+拼单	pin dan	2		
+并单	bing dan	2		
+分批	fen pi	2		
+分批装运	fen pi zhuang yun	2		
+分批发货	fen pi fa huo	2		
+转船	zhuan chuan	2		
+转运港	zhuan yun gang	2		
+不允许转运	bu yun xu zhuan yun	2		
+允许分批	yun xu fen pi	2		
+纺织品	fang zhi pin	2		
+服装	fu zhuang	2		
+成衣	cheng yi	2		
+童装	tong zhuang	2		
+女装	nv zhuang	2		
+男装	nan zhuang	2		
+内衣	nei yi	2		
+袜子	wa zi	2		
+鞋子	xie zi	2		
+运动鞋	yun dong xie	2		
+拖鞋	tuo xie	2		
+凉鞋	liang xie	2		
+皮鞋	pi xie	2		
+帆布鞋	fan bu xie	2		
+箱包	xiang bao	2		
+背包	bei bao	2		
+手提包	shou ti bao	2		
+钱包	qian bao	2		
+皮带	pi dai	2		
+帽子	mao zi	2		
+围巾	wei jin	2		
+手套	shou tao	2		
+家纺	jia fang	2		
+床上用品	chuang shang yong pin	2		
+窗帘	chuang lian	2		
+地毯	di tan	2		
+毛巾	mao jin	2		
+浴巾	yu jin	2		
+布料	bu liao	2		
+坯布	pi bu	2		
+染色	ran se	2		
+印花	yin hua	2		
+刺绣	ci xiu	2		
+拉链	la lian	2		
+纽扣	niu kou	2		
+辅料	fu liao	2		
+涤纶	di lun	2		
+纯棉	chun mian	2		
+涤棉	di mian	2		
+尼龙	ni long	2		
+腈纶	jing lun	2		
+羊毛	yang mao	2		
+真丝	zhen si	2		
+亚麻	ya ma	2		
+氨纶	an lun	2		
+塑料	su liao	2		
+塑料制品	su liao zhi pin	2		
+塑胶	su jiao	2		
+注塑	zhu su	2		
+吹塑	chui su	2		
+挤出	ji chu	2		
+模塑	mo su	2		
+聚乙烯	ju yi xi	2		
+聚丙烯	ju bing xi	2		
+聚氯乙烯	ju lv yi xi	2		
+树脂	shu zhi	2		
+橡胶	xiang jiao	2		
+硅胶	gui jiao	2		
+泡沫	pao mo	2		
+碳钢	tan gang	2		
+合金	he jin	2		
+铝材	lv cai	2		
+铝合金	lv he jin	2		
+铜材	tong cai	2		
+钢材	gang cai	2		
+钢管	gang guan	2		
+钢板	gang ban	2		
+钢筋	gang jin	2		
+角钢	jiao gang	2		
+型材	xing cai	2		
+五金	wu jin	2		
+五金件	wu jin jian	2		
+螺丝	luo si	2		
+螺母	luo mu	2		
+螺栓	luo shuan	2		
+轴承	zhou cheng	2		
+弹簧	tan huang	2		
+阀门	fa men	2		
+管件	guan jian	2		
+法兰	fa lan	2		
+接头	jie tou	2		
+焊接	han jie	2		
+铸造	zhu zao	2		
+锻造	duan zao	2		
+冲压	chong ya	2		
+机加工	ji jia gong	2		
+数控	shu kong	2		
+车床	che chuang	2		
+铣床	xi chuang	2		
+机械	ji xie	2		
+机械设备	ji xie she bei	2		
+设备	she bei	2		
+整套设备	zheng tao she bei	2		
+成套设备	cheng tao she bei	2		
+流水线	liu shui xian	2		
+自动化	zi dong hua	2		
+包装机	bao zhuang ji	2		
+灌装机	guan zhuang ji	2		
+搅拌机	jiao ban ji	2		
+粉碎机	fen sui ji	2		
+压路机	ya lu ji	2		
+挖掘机	wa jue ji	2		
+装载机	zhuang zai ji	2		
+起重机	qi zhong ji	2		
+发电机	fa dian ji	2		
+柴油发电机	chai you fa dian ji	2		
+变压器	bian ya qi	2		
+电缆	dian lan	2		
+电线	dian xian	2		
+开关	kai guan	2		
+插座	cha zuo	2		
+断路器	duan lu qi	2		
+配电柜	pei dian gui	2		
+电机	dian ji	2		
+马达	ma da	2		
+水泵	shui beng	2		
+空压机	kong ya ji	2		
+压缩机	ya suo ji	2		
+空调	kong tiao	2		
+冰箱	bing xiang	2		
+冷库	leng ku	2		
+冷链	leng lian	2		
+冷冻	leng dong	2		
+冷藏	leng cang	2		
+保鲜	bao xian	2		
+洗衣机	xi yi ji	2		
+电视	dian shi	2		
+电视机	dian shi ji	2		
+手机	shou ji	2		
+手机壳	shou ji ke	2		
+充电器	chong dian qi	2		
+充电宝	chong dian bao	2		
+数据线	shu ju xian	2		
+耳机	er ji	2		
+蓝牙	lan ya	2		
+蓝牙耳机	lan ya er ji	2		
+音箱	yin xiang	2		
+摄像头	she xiang tou	2		
+监控	jian kong	2		
+路由器	lu you qi	2		
+电脑	dian nao	2		
+笔记本电脑	bi ji ben dian nao	2		
+平板	ping ban	2		
+显示器	xian shi qi	2		
+键盘	jian pan	2		
+鼠标	shu biao	2		
+打印机	da yin ji	2		
+电池	dian chi	2		
+锂电池	li dian chi	2		
+太阳能	tai yang neng	2		
+太阳能板	tai yang neng ban	2		
+光伏	guang fu	2		
+逆变器	ni bian qi	2		
+储能	chu neng	2		
+路灯	lu deng	2		
+灯具	deng ju	2		
+灯泡	deng pao	2		
+灯管	deng guan	2		
+照明	zhao ming	2		
+照明灯	zhao ming deng	2		
+防水	fang shui	2		
+防火	fang huo	2		
+防腐	fang fu	2		
+防锈	fang xiu	2		
+防潮	fang chao	2		
+耐高温	nai gao wen	2		
+耐磨	nai mo	2		
+环保	huan bao	2		
+食品	shi pin	2		
+食品级	shi pin ji	2		
+调味料	tiao wei liao	2		
+调料	tiao liao	2		
+酱油	jiang you	2		
+辣椒酱	la jiao jiang	2		
+方便面	fang bian mian	2		
+饼干	bing gan	2		
+糖果	tang guo	2		
+巧克力	qiao ke li	2		
+咖啡豆	ka fei dou	2		
+棕榈油	zong lv you	2		
+椰子	ye zi	2		
+椰子油	ye zi you	2		
+椰壳	ye ke	2		
+椰子粉	ye zi fen	2		
+橡胶木	xiang jiao mu	2		
+燕窝	yan wo	2		
+香料	xiang liao	2		
+胡椒	hu jiao	2		
+丁香	ding xiang	2		
+肉桂	rou gui	2		
+海产品	hai chan pin	2		
+冻鱼	dong yu	2		
+鱿鱼	you yu	2		
+海参	hai shen	2		
+水产	shui chan	2		
+水果	shui guo	2		
+榴莲	liu lian	2		
+香蕉	xiang jiao	2		
+芒果	mang guo	2		
+木材	mu cai	2		
+实木	shi mu	2		
+板材	ban cai	2		
+胶合板	jiao he ban	2		
+家具	jia ju	2		
+餐桌	can zhuo	2		
+椅子	yi zi	2		
+沙发	sha fa	2		
+床垫	chuang dian	2		
+衣柜	yi gui	2		
+化妆品	hua zhuang pin	2		
+护肤品	hu fu pin	2		
+面膜	mian mo	2		
+洗发水	xi fa shui	2		
+沐浴露	mu yu lu	2		
+牙膏	ya gao	2		
+香皂	xiang zao	2		
+肥皂	fei zao	2		
+洗衣液	xi yi ye	2		
+卫生纸	wei sheng zhi	2		
+湿巾	shi jin	2		
+纸尿裤	zhi niao ku	2		
+卫生巾	wei sheng jin	2		
+口罩	kou zhao	2		
+医用口罩	yi yong kou zhao	2		
+防护服	fang hu fu	2		
+医疗器械	yi liao qi xie	2		
+药品	yao pin	2		
+保健品	bao jian pin	2		
+玩具	wan ju	2		
+积木	ji mu	2		
+毛绒玩具	mao rong wan ju	2		
+文具	wen ju	2		
+笔记本	bi ji ben	2		
+书包	shu bao	2		
+礼品	li pin	2		
+礼盒	li he	2		
+赠品	zeng pin	2		
+促销品	cu xiao pin	2		
+广告礼品	guang gao li pin	2		
+陶瓷	tao ci	2		
+瓷砖	ci zhuan	2		
+卫浴	wei yu	2		
+马桶	ma tong	2		
+水龙头	shui long tou	2		
+玻璃	bo li	2		
+玻璃瓶	bo li ping	2		
+塑料瓶	su liao ping	2		
+易拉罐	yi la guan	2		
+瓶盖	ping gai	2		
+标贴	biao tie	2		
+油漆	you qi	2		
+涂料	tu liao	2		
+胶水	jiao shui	2		
+胶带	jiao dai	2		
+化工	hua gong	2		
+化工原料	hua gong yuan liao	2		
+添加剂	tian jia ji	2		
+肥料	fei liao	2		
+农药	nong yao	2		
+种子	zhong zi	2		
+饲料	si liao	2		
+包材	bao cai	2		
+纸板	zhi ban	2		
+瓦楞纸	wa leng zhi	2		
+稍等	shao deng	2		
+稍等一下	shao deng yi xia	2		
+请稍等	qing shao deng	2		
+马上	ma shang	2		
+马上回复	ma shang hui fu	2		
+马上发	ma shang fa	2		
+马上处理	ma shang chu li	2		
+马上安排	ma shang an pai	2		
+等一下	deng yi xia	2		
+我看看	wo kan kan	2		
+我查一下	wo cha yi xia	2		
+我问一下	wo wen yi xia	2		
+我确认一下	wo que ren yi xia	2		
+我核实一下	wo he shi yi xia	2		
+我跟进一下	wo gen jin yi xia	2		
+我催一下	wo cui yi xia	2		
+我安排一下	wo an pai yi xia	2		
+我再考虑一下	wo zai kao lv yi xia	2		
+我再想想	wo zai xiang xiang	2		
+我跟老板商量	wo gen lao ban shang liang	2		
+我跟领导汇报	wo gen ling dao hui bao	2		
+我回头给你	wo hui tou gei ni	2		
+晚点回复	wan dian hui fu	2		
+晚点给你	wan dian gei ni	2		
+稍后给你	shao hou gei ni	2		
+今天之内	jin tian zhi nei	2		
+今天下班前	jin tian xia ban qian	2		
+明天上午	ming tian shang wu	2		
+明天下午	ming tian xia wu	2		
+下周一	xia zhou yi	2		
+下周初	xia zhou chu	2		
+月底前	yue di qian	2		
+月底之前	yue di zhi qian	2		
+月中	yue zhong	2		
+月初	yue chu	2		
+年底	nian di	2		
+年前	nian qian	2		
+年后	nian hou	2		
+春节前	chun jie qian	2		
+春节后	chun jie hou	2		
+开斋节	kai zhai jie	2		
+开斋节假期	kai zhai jie jia qi	2		
+斋月	zhai yue	2		
+斋月期间	zhai yue qi jian	2		
+放假	fang jia	2		
+假期	jia qi	2		
+节假日	jie jia ri	2		
+公共假日	gong gong jia ri	2		
+休息日	xiu xi ri	2		
+上班	shang ban	2		
+下班	xia ban	2		
+请假	qing jia	2		
+调休	tiao xiu	2		
+出国	chu guo	2		
+回国	hui guo	2		
+回国探亲	hui guo tan qin	2		
+回老家	hui lao jia	2		
+回雅加达	hui ya jia da	2		
+去泗水	qu si shui	2		
+去万隆	qu wan long	2		
+去棉兰	qu mian lan	2		
+去巴厘岛	qu ba li dao	2		
+在路上	zai lu shang	2		
+在忙	zai mang	2		
+在开会	zai kai hui	2		
+在吃饭	zai chi fan	2		
+在睡觉	zai shui jiao	2		
+刚到	gang dao	2		
+刚好	gang hao	2		
+刚看到	gang kan dao	2		
+刚收到	gang shou dao	2		
+刚发出	gang fa chu	2		
+刚下飞机	gang xia fei ji	2		
+刚出门	gang chu men	2		
+已读	yi du	2		
+已读不回	yi du bu hui	2		
+已收到	yi shou dao	2		
+收到了	shou dao le	2		
+收到谢谢	shou dao xie xie	2		
+好的收到	hao de shou dao	2		
+好的没问题	hao de mei wen ti	2		
+没问题	mei wen ti	2		
+没关系	mei guan xi	2		
+不客气	bu ke qi	2		
+不好意思	bu hao yi si	2		
+抱歉	bao qian	2		
+对不起	dui bu qi	2		
+麻烦你了	ma fan ni le	2		
+麻烦了	ma fan le	2		
+辛苦了	xin ku le	2		
+辛苦你了	xin ku ni le	2		
+谢谢你	xie xie ni	2		
+多谢	duo xie	2		
+非常感谢	fei chang gan xie	2		
+感谢支持	gan xie zhi chi	2		
+感谢合作	gan xie he zuo	2		
+感谢配合	gan xie pei he	2		
+请多关照	qing duo guan zhao	2		
+请多指教	qing duo zhi jiao	2		
+合作愉快	he zuo yu kuai	2		
+期待合作	qi dai he zuo	2		
+期待您的回复	qi dai nin de hui fu	2		
+期待回复	qi dai hui fu	2		
+盼回复	pan hui fu	2		
+请回复	qing hui fu	2		
+请回复我	qing hui fu wo	2		
+请尽快回复	qing jin kuai hui fu	2		
+请尽快确认	qing jin kuai que ren	2		
+请尽快安排	qing jin kuai an pai	2		
+请尽快处理	qing jin kuai chu li	2		
+请及时回复	qing ji shi hui fu	2		
+请告知	qing gao zhi	2		
+请告诉我	qing gao su wo	2		
+请通知我	qing tong zhi wo	2		
+请提醒我	qing ti xing wo	2		
+请转告	qing zhuan gao	2		
+请转达	qing zhuan da	2		
+请查收	qing cha shou	2		
+请查看	qing cha kan	2		
+请核对	qing he dui	2		
+请核实	qing he shi	2		
+请确认	qing que ren	2		
+请审核	qing shen he	2		
+请审批	qing shen pi	2		
+请签字	qing qian zi	2		
+请盖章	qing gai zhang	2		
+请付款	qing fu kuan	2		
+请汇款	qing hui kuan	2		
+请安排发货	qing an pai fa huo	2		
+请安排出货	qing an pai chu huo	2		
+请安排付款	qing an pai fu kuan	2		
+请发我	qing fa wo	2		
+请发给我	qing fa gei wo	2		
+请发邮件	qing fa you jian	2		
+请发照片	qing fa zhao pian	2		
+请发视频	qing fa shi pin	2		
+请发报价	qing fa bao jia	2		
+请发资料	qing fa zi liao	2		
+请发地址	qing fa di zhi	2		
+请发定位	qing fa ding wei	2		
+请发图片	qing fa tu pian	2		
+请提供	qing ti gong	2		
+请提供资料	qing ti gong zi liao	2		
+请提供照片	qing ti gong zhao pian	2		
+请提供报价	qing ti gong bao jia	2		
+请提供发票	qing ti gong fa piao	2		
+请提供银行信息	qing ti gong yin hang xin xi	2		
+请提供收货地址	qing ti gong shou huo di zhi	2		
+请提供联系方式	qing ti gong lian xi fang shi	2		
+请问	qing wen	2		
+请问一下	qing wen yi xia	2		
+请问您是	qing wen nin shi	2		
+请问您贵姓	qing wen nin gui xing	2		
+请问有现货吗	qing wen you xian huo ma	2		
+请问多少钱	qing wen duo shao qian	2		
+请问什么时候	qing wen shen me shi hou	2		
+请问怎么付款	qing wen zen me fu kuan	2		
+请问能不能	qing wen neng bu neng	2		
+请问可以吗	qing wen ke yi ma	2		
+请问是否可以	qing wen shi fou ke yi	2		
+能不能	neng bu neng	2		
+可不可以	ke bu ke yi	2		
+行不行	xing bu xing	2		
+好不好	hao bu hao	2		
+对不对	dui bu dui	2		
+是不是	shi bu shi	2		
+有没有	you mei you	2		
+要不要	yao bu yao	2		
+需不需要	xu bu xu yao	2		
+方不方便	fang bu fang bian	2		
+方便的话	fang bian de hua	2		
+如果可以	ru guo ke yi	2		
+如果方便	ru guo fang bian	2		
+如果没问题	ru guo mei wen ti	2		
+如果有问题	ru guo you wen ti	2		
+如果需要	ru guo xu yao	2		
+如果不行	ru guo bu xing	2		
+如果可以的话	ru guo ke yi de hua	2		
+如果有任何问题	ru guo you ren he wen ti	2		
+有问题随时联系	you wen ti sui shi lian xi	2		
+有任何问题请联系	you ren he wen ti qing lian xi	2		
+随时联系	sui shi lian xi	2		
+随时找我	sui shi zhao wo	2		
+保持联系	bao chi lian xi	2		
+保持沟通	bao chi gou tong	2		
+保持联络	bao chi lian luo	2		
+联系方式	lian xi fang shi	2		
+联系人	lian xi ren	2		
+联系电话	lian xi dian hua	2		
+手机号	shou ji hao	2		
+手机号码	shou ji hao ma	2		
+电话号码	dian hua hao ma	2		
+电子邮箱	dian zi you xiang	2		
+邮箱地址	you xiang di zhi	2		
+邮箱	you xiang	2		
+微信号	wei xin hao	2		
+微信群	wei xin qun	2		
+微信转账	wei xin zhuan zhang	2		
+扫码	sao ma	2		
+扫一扫	sao yi sao	2		
+二维码	er wei ma	2		
+加微信	jia wei xin	2		
+加好友	jia hao you	2		
+加我微信	jia wo wei xin	2		
+拉群	la qun	2		
+建群	jian qun	2		
+群里	qun li	2		
+群聊	qun liao	2		
+朋友圈	peng you quan	2		
+发朋友圈	fa peng you quan	2		
+点赞	dian zan	2		
+转发	zhuan fa	2		
+红包	hong bao	2		
+发红包	fa hong bao	2		
+抢红包	qiang hong bao	2		
+截图	jie tu	2		
+截屏	jie ping	2		
+录屏	lu ping	2		
+语音	yu yin	2		
+语音通话	yu yin tong hua	2		
+视频通话	shi pin tong hua	2		
+视频会议	shi pin hui yi	2		
+线上会议	xian shang hui yi	2		
+线下会议	xian xia hui yi	2		
+开会	kai hui	2		
+会议室	hui yi shi	2		
+会议纪要	hui yi ji yao	2		
+会议安排	hui yi an pai	2		
+会议时间	hui yi shi jian	2		
+会议链接	hui yi lian jie	2		
+会议改期	hui yi gai qi	2		
+参加会议	can jia hui yi	2		
+准时参加	zhun shi can jia	2		
+线上沟通	xian shang gou tong	2		
+线下见面	xian xia jian mian	2		
+见面聊	jian mian liao	2		
+当面谈	dang mian tan	2		
+当面沟通	dang mian gou tong	2		
+电话沟通	dian hua gou tong	2		
+电话联系	dian hua lian xi	2		
+电话确认	dian hua que ren	2		
+邮件确认	you jian que ren	2		
+书面确认	shu mian que ren	2		
+口头确认	kou tou que ren	2		
+明确	ming que	2		
+明确一下	ming que yi xia	2		
+明确告知	ming que gao zhi	2		
+说明一下	shuo ming yi xia	2		
+解释一下	jie shi yi xia	2		
+补充一下	bu chong yi xia	2		
+补充说明	bu chong shuo ming	2		
+补充资料	bu chong zi liao	2		
+补充材料	bu chong cai liao	2		
+附件	fu jian	2		
+见附件	jian fu jian	2		
+详见附件	xiang jian fu jian	2		
+请见附件	qing jian fu jian	2		
+附上	fu shang	2		
+附上照片	fu shang zhao pian	2		
+随附	sui fu	2		
+抄送	chao song	2		
+转发邮件	zhuan fa you jian	2		
+回复邮件	hui fu you jian	2		
+群发	qun fa	2		
+发送	fa song	2		
+发出	fa chu	2		
+已发送	yi fa song	2		
+已发出	yi fa chu	2		
+已发货	yi fa huo	2		
+已出货	yi chu huo	2		
+已付款	yi fu kuan	2		
+已汇款	yi hui kuan	2		
+已转账	yi zhuan zhang	2		
+已下单	yi xia dan	2		
+已确认	yi que ren	2		
+已收到货	yi shou dao huo	2		
+已收到款	yi shou dao kuan	2		
+已签收	yi qian shou	2		
+未签收	wei qian shou	2		
+未收到	wei shou dao	2		
+未付款	wei fu kuan	2		
+未发货	wei fa huo	2		
+未确认	wei que ren	2		
+待确认	dai que ren	2		
+待付款	dai fu kuan	2		
+待发货	dai fa huo	2		
+待处理	dai chu li	2		
+处理中	chu li zhong	2		
+进行中	jin xing zhong	2		
+已完成	yi wan cheng	2		
+已取消	yi qu xiao	2		
+已退款	yi tui kuan	2		
+已退货	yi tui huo	2		
+大雅加达	da ya jia da	1		
+北雅加达	bei ya jia da	1		
+西雅加达	xi ya jia da	1		
+东雅加达	dong ya jia da	1		
+南雅加达	nan ya jia da	1		
+中雅加达	zhong ya jia da	1		
+万丹省	wan dan sheng	1		
+德波	de bo	1		
+勿加泗市	wu jia si shi	1		
+唐格朗	tang ge lang	1		
+南唐格朗	nan tang ge lang	1		
+丹格朗	dan ge lang	1		
+芝卡朗	zhi ka lang	1		
+卡拉旺	ka la wang	1		
+芝加朗	zhi jia lang	1		
+梭罗	suo luo	1		
+茂物市	mao wu shi	1		
+勿里洞	wu li dong	1		
+巴东	ba dong	1		
+北干巴鲁	bei gan ba lu	1		
+占碑	zhan bei	1		
+明古鲁	ming gu lu	1		
+楠榜	nan bang	1		
+班达楠榜	ban da nan bang	1		
+邦加	bang jia	1		
+邦加勿里洞	bang jia wu li dong	1		
+廖内	liao nei	1		
+廖内群岛	liao nei qun dao	1		
+巴淡	ba dan	1		
+民丹岛	min dan dao	1		
+峇淡	ba dan	1		
+亚齐	ya qi	1		
+班达亚齐	ban da ya qi	1		
+北苏门答腊	bei su men da la	1		
+南苏门答腊	nan su men da la	1		
+西苏门答腊	xi su men da la	1		
+爪哇	zhao wa	1		
+东加里曼丹	dong jia li man dan	1		
+西加里曼丹	xi jia li man dan	1		
+南加里曼丹	nan jia li man dan	1		
+中加里曼丹	zhong jia li man dan	1		
+北加里曼丹	bei jia li man dan	1		
+三马林达	san ma lin da	1		
+打拉根	da la gen	1		
+登巴萨	deng ba sa	1		
+龙目岛	long mu dao	1		
+马打兰	ma da lan	1		
+松巴哇	song ba wa	1		
+弗洛勒斯	fu luo le si	1		
+帝汶	di wen	1		
+古邦	gu bang	1		
+西苏拉威西	xi su la wei xi	1		
+南苏拉威西	nan su la wei xi	1		
+北苏拉威西	bei su la wei xi	1		
+中苏拉威西	zhong su la wei xi	1		
+东南苏拉威西	dong nan su la wei xi	1		
+万鸦老	wan ya lao	1		
+美娜多	mei na duo	1		
+肯达里	ken da li	1		
+巴布亚	ba bu ya	1		
+西巴布亚	xi ba bu ya	1		
+查亚普拉	cha ya pu la	1		
+马鲁古	ma lu gu	1		
+安汶	an wen	1		
+特尔纳特	te er na te	1		
+丹绒不碌	dan rong bu lu	1		
+丹戎佩拉	dan rong pei la	1		
+丹戎佩拉克	dan rong pei la ke	1		
+丹绒佩拉	dan rong pei la	1		
+勿拉湾港	wu la wan gang	1		
+芝拉扎	zhi la zha	1		
+芝拉扎港	zhi la zha gang	1		
+万丹港	wan dan gang	1		
+美娜多港	mei na duo gang	1		
+望加锡港	wang jia xi gang	1		
+棉兰港	mian lan gang	1		
+勿拉湾码头	wu la wan ma tou	1		
+新丹戎不碌	xin dan rong bu lu	1		
+帕蒂姆班	pa di mu ban	1		
+帕蒂姆班港	pa di mu ban gang	1		
+苏加诺哈达国际机场	su jia nuo ha da guo ji ji chang	1		
+苏加诺哈达机场	su jia nuo ha da ji chang	1		
+哈利姆机场	ha li mu ji chang	1		
+朱安达国际机场	zhu an da guo ji ji chang	1		
+朱安达机场	zhu an da ji chang	1		
+努拉赖国际机场	nu la lai guo ji ji chang	1		
+伍拉莱国际机场	wu la lai guo ji ji chang	1		
+伍拉莱机场	wu la lai ji chang	1		
+爪哇岛上	zhao wa dao shang	1		
+印尼文	yin ni wen	1		
+印尼华人	yin ni hua ren	1		
+印尼人	yin ni ren	1		
+印尼市场	yin ni shi chang	1		
+印尼税务局	yin ni shui wu ju	1		
+印尼央行	yin ni yang hang	1		
+印尼投资协调委员会	yin ni tou zi xie tiao wei yuan hui	1		
+印尼工业部	yin ni gong ye bu	1		
+印尼贸易部	yin ni mao yi bu	1		
+印尼卫生部	yin ni wei sheng bu	1		
+印尼食品药品监督管理局	yin ni shi pin yao pin jian du guan li ju	1		
+中国驻印尼大使馆	zhong guo zhu yin ni da shi guan	1		
+中国驻雅加达大使馆	zhong guo zhu ya jia da da shi guan	1		
+中国驻泗水总领事馆	zhong guo zhu si shui zong ling shi guan	1		
+中国驻棉兰总领事馆	zhong guo zhu mian lan zong ling shi guan	1		
+中国驻登巴萨总领事馆	zhong guo zhu deng ba sa zong ling shi guan	1		
+中国驻印尼	zhong guo zhu yin ni	1		
+中国银行雅加达分行	zhong guo yin hang ya jia da fen hang	1		
+工商银行雅加达分行	gong shang yin hang ya jia da fen hang	1		
+交通银行	jiao tong yin hang	1		
+招商银行	zhao shang yin hang	1		
+中信银行	zhong xin yin hang	1		
+平安银行	ping an yin hang	1		
+汇丰银行	hui feng yin hang	1		
+渣打银行	zha da yin hang	1		
+花旗银行	hua qi yin hang	1		
+中央亚细亚银行	zhong yang ya xi ya yin hang	1		
+印尼国家银行	yin ni guo jia yin hang	1		
+印尼人民银行	yin ni ren min yin hang	1		
+万国宝银行	wan guo bao yin hang	1		
+中国	zhong guo	1		
+中国大陆	zhong guo da lu	1		
+中国香港	zhong guo xiang gang	1		
+中国澳门	zhong guo ao men	1		
+中国台湾	zhong guo tai wan	1		
+北京	bei jing	1		
+上海	shang hai	1		
+广州	guang zhou	1		
+深圳	shen zhen	1		
+天津	tian jin	1		
+重庆	chong qing	1		
+南京	nan jing	1		
+杭州	hang zhou	1		
+宁波	ning bo	1		
+苏州	su zhou	1		
+无锡	wu xi	1		
+常州	chang zhou	1		
+温州	wen zhou	1		
+金华	jin hua	1		
+义乌	yi wu	1		
+台州	tai zhou	1		
+绍兴	shao xing	1		
+嘉兴	jia xing	1		
+湖州	hu zhou	1		
+舟山	zhou shan	1		
+青岛	qing dao	1		
+烟台	yan tai	1		
+威海	wei hai	1		
+济南	ji nan	1		
+潍坊	wei fang	1		
+临沂	lin yi	1		
+大连	da lian	1		
+沈阳	shen yang	1		
+哈尔滨	ha er bin	1		
+长春	chang chun	1		
+石家庄	shi jia zhuang	1		
+唐山	tang shan	1		
+秦皇岛	qin huang dao	1		
+郑州	zheng zhou	1		
+洛阳	luo yang	1		
+武汉	wu han	1		
+长沙	chang sha	1		
+南昌	nan chang	1		
+合肥	he fei	1		
+福州	fu zhou	1		
+厦门	xia men	1		
+泉州	quan zhou	1		
+漳州	zhang zhou	1		
+莆田	pu tian	1		
+东莞	dong guan	1		
+佛山	fo shan	1		
+中山	zhong shan	1		
+珠海	zhu hai	1		
+惠州	hui zhou	1		
+汕头	shan tou	1		
+潮州	chao zhou	1		
+揭阳	jie yang	1		
+江门	jiang men	1		
+肇庆	zhao qing	1		
+清远	qing yuan	1		
+南宁	nan ning	1		
+钦州	qin zhou	1		
+防城港	fang cheng gang	1		
+北海	bei hai	1		
+桂林	gui lin	1		
+柳州	liu zhou	1		
+昆明	kun ming	1		
+成都	cheng du	1		
+西安	xi an	1		
+兰州	lan zhou	1		
+乌鲁木齐	wu lu mu qi	1		
+海口	hai kou	1		
+三亚	san ya	1		
+贵阳	gui yang	1		
+太原	tai yuan	1		
+呼和浩特	hu he hao te	1		
+银川	yin chuan	1		
+西宁	xi ning	1		
+拉萨	la sa	1		
+广东	guang dong	1		
+广东省	guang dong sheng	1		
+广西	guang xi	1		
+福建	fu jian	1		
+福建省	fu jian sheng	1		
+浙江	zhe jiang	1		
+浙江省	zhe jiang sheng	1		
+江苏	jiang su	1		
+江苏省	jiang su sheng	1		
+山东	shan dong	1		
+山东省	shan dong sheng	1		
+河北	he bei	1		
+河南	he nan	1		
+湖北	hu bei	1		
+湖南	hu nan	1		
+江西	jiang xi	1		
+安徽	an hui	1		
+四川	si chuan	1		
+云南	yun nan	1		
+贵州	gui zhou	1		
+陕西	shan xi	1		
+山西	shan xi	1		
+辽宁	liao ning	1		
+吉林	ji lin	1		
+黑龙江	hei long jiang	1		
+海南	hai nan	1		
+甘肃	gan su	1		
+青海	qing hai	1		
+宁夏	ning xia	1		
+新疆	xin jiang	1		
+西藏	xi zang	1		
+内蒙古	nei meng gu	1		
+长三角	chang san jiao	1		
+珠三角	zhu san jiao	1		
+环渤海	huan bo hai	1		
+粤港澳	yue gang ao	1		
+粤港澳大湾区	yue gang ao da wan qu	1		
+盐田港	yan tian gang	1		
+蛇口港	she kou gang	1		
+黄埔港	huang pu gang	1		
+南沙港	nan sha gang	1		
+大铲湾	da chan wan	1		
+赤湾港	chi wan gang	1		
+上海港	shang hai gang	1		
+洋山港	yang shan gang	1		
+外高桥	wai gao qiao	1		
+宁波港	ning bo gang	1		
+北仑港	bei lun gang	1		
+舟山港	zhou shan gang	1		
+青岛港	qing dao gang	1		
+天津港	tian jin gang	1		
+大连港	da lian gang	1		
+厦门港	xia men gang	1		
+钦州港	qin zhou gang	1		
+广州港	guang zhou gang	1		
+深圳港	shen zhen gang	1		
+香港港	xiang gang gang	1		
+义乌国际商贸城	yi wu guo ji shang mao cheng	1		
+广交会	guang jiao hui	1		
+进博会	jin bo hui	1		
+义博会	yi bo hui	1		
+中国进出口商品交易会	zhong guo jin chu kou shang pin jiao yi hui	1		
+中国国际进口博览会	zhong guo guo ji jin kou bo lan hui	1		
+广州琶洲	guang zhou pa zhou	1		
+琶洲展馆	pa zhou zhan guan	1		
+琶洲	pa zhou	1		
+保利展馆	bao li zhan guan	1		
+东盟博览会	dong meng bo lan hui	1		
+南宁国际会展中心	nan ning guo ji hui zhan zhong xin	1		
+雅加达国际展览中心	ya jia da guo ji zhan lan zhong xin	1		
+雅加达会展中心	ya jia da hui zhan zhong xin	1		
+雅加达国际博览中心	ya jia da guo ji bo lan zhong xin	1		
+吉隆坡	ji long po	1		
+槟城	bin cheng	1		
+柔佛	rou fu	1		
+新山	xin shan	1		
+曼谷	man gu	1		
+河内	he nei	1		
+胡志明市	hu zhi ming shi	1		
+胡志明	hu zhi ming	1		
+马尼拉	ma ni la	1		
+柬埔寨	jian pu zhai	1		
+金边	jin bian	1		
+缅甸	mian dian	1		
+仰光	yang guang	1		
+老挝	lao wo	1		
+文莱	wen lai	1		
+东帝汶	dong di wen	1		
+印度	yin du	1		
+孟买	meng mai	1		
+新德里	xin de li	1		
+巴基斯坦	ba ji si tan	1		
+斯里兰卡	si li lan ka	1		
+孟加拉国	meng jia la guo	1		
+日本	ri ben	1		
+东京	dong jing	1		
+大阪	da ban	1		
+韩国	han guo	1		
+首尔	shou er	1		
+釜山	fu shan	1		
+澳大利亚	ao da li ya	1		
+悉尼	xi ni	1		
+墨尔本	mo er ben	1		
+新西兰	xin xi lan	1		
+迪拜	di bai	1		
+阿联酋	a lian qiu	1		
+沙特	sha te	1		
+沙特阿拉伯	sha te a la bo	1		
+土耳其	tu er qi	1		
+埃及	ai ji	1		
+南非	nan fei	1		
+尼日利亚	ni ri li ya	1		
+肯尼亚	ken ni ya	1		
+俄罗斯	e luo si	1		
+德国	de guo	1		
+法国	fa guo	1		
+英国	ying guo	1		
+意大利	yi da li	1		
+西班牙	xi ban ya	1		
+荷兰	he lan	1		
+鹿特丹	lu te dan	1		
+汉堡	han bao	1		
+安特卫普	an te wei pu	1		
+美国	mei guo	1		
+洛杉矶	luo shan ji	1		
+长滩	chang tan	1		
+纽约	niu yue	1		
+加拿大	jia na da	1		
+墨西哥	mo xi ge	1		
+巴西	ba xi	1		
+智利	zhi li	1		
+秘鲁	bi lu	1		
+阿根廷	a gen ting	1		

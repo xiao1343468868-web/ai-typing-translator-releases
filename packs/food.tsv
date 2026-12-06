@@ -1,0 +1,169 @@
+# pack id=food name=食品农产品 version=1
+# 来源：自行整理（印尼语/英语对照由 AI 生成，抽查）；无第三方授权限制。
+# 词	拼音	档位	印尼语	英语
+食品级	shi pin ji	2	food grade	food grade
+保质期	bao zhi qi	2	masa kedaluwarsa	shelf life
+生产日期	sheng chan ri qi	2	tanggal produksi	production date
+有效期	you xiao qi	2	tanggal kedaluwarsa	expiry date
+配料表	pei liao biao	2	daftar bahan	ingredients
+营养成分表	ying yang cheng fen biao	2	informasi nilai gizi	nutrition facts
+添加剂	tian jia ji	2	bahan tambahan	additives
+防腐剂	fang fu ji	2	pengawet	preservative
+色素	se su	2	pewarna	coloring
+香精	xiang jing	2	perisa	flavoring
+无添加	wu tian jia	2	tanpa tambahan	no additives
+清真认证	qing zhen ren zheng	2	sertifikasi halal	halal certification
+清真食品	qing zhen shi pin	2	makanan halal	halal food
+有机	you ji	2	organik	organic
+非转基因	fei zhuan ji yin	2	non-GMO	non-GMO
+散装	san zhuang	2	curah	bulk
+袋装	dai zhuang	2	kemasan kantong	bagged
+罐装	guan zhuang	2	kaleng	canned
+瓶装	ping zhuang	2	botol	bottled
+真空包装	zhen kong bao zhuang	2	kemasan vakum	vacuum pack
+充氮包装	chong dan bao zhuang	2	kemasan nitrogen	nitrogen flush
+冷冻	leng dong	2	beku	frozen
+冷藏	leng cang	2	dingin	chilled
+速冻	su dong	2	beku cepat	quick frozen
+冷链运输	leng lian yun shu	2	rantai dingin	cold chain
+冷藏柜	leng cang gui	2	kontainer reefer	reefer container
+恒温	heng wen	2	suhu konstan	constant temperature
+零下十八度	ling xia shi ba du	2	minus 18 derajat	minus 18°C
+解冻	jie dong	2	mencairkan	thaw
+水分	shui fen	2	kadar air	moisture
+含水量	han shui liang	2	kadar air	moisture content
+杂质	za zhi	2	kotoran	impurity
+破碎率	po sui lv	2	persentase patah	broken rate
+等级	deng ji	2	grade	grade
+一级	yi ji	2	grade A	grade A
+特级	te ji	2	premium	premium grade
+统货	tong huo	2	campuran	mixed grade
+大米	da mi	2	beras	rice
+香米	xiang mi	2	beras wangi	fragrant rice
+糯米	nuo mi	2	beras ketan	glutinous rice
+面粉	mian fen	2	tepung terigu	wheat flour
+淀粉	dian fen	2	tepung kanji / pati	starch
+木薯	mu shu	2	singkong	cassava
+木薯粉	mu shu fen	2	tepung tapioka	tapioca flour
+玉米	yu mi	2	jagung	corn
+玉米淀粉	yu mi dian fen	2	tepung maizena	corn starch
+大豆	da dou	2	kedelai	soybean
+豆粕	dou po	2	bungkil kedelai	soybean meal
+花生	hua sheng	2	kacang tanah	peanut
+绿豆	lv dou	2	kacang hijau	mung bean
+红豆	hong dou	2	kacang merah	red bean
+芝麻	zhi ma	2	wijen	sesame
+咖啡豆	ka fei dou	2	biji kopi	coffee beans
+生豆	sheng dou	2	green bean	green coffee
+烘焙	hong bei	2	sangrai	roasted
+可可豆	ke ke dou	2	biji kakao	cocoa beans
+可可粉	ke ke fen	2	bubuk kakao	cocoa powder
+茶叶	cha ye	2	teh	tea leaves
+红茶	hong cha	2	teh hitam	black tea
+绿茶	lv cha	2	teh hijau	green tea
+白砂糖	bai sha tang	2	gula pasir	white sugar
+红糖	hong tang	2	gula merah	brown sugar
+椰糖	ye tang	2	gula kelapa	coconut sugar
+棕榈糖	zong lv tang	2	gula aren	palm sugar
+食盐	shi yan	2	garam	salt
+海盐	hai yan	2	garam laut	sea salt
+食用油	shi yong you	2	minyak goreng	cooking oil
+棕榈油	zong lv you	2	minyak sawit	palm oil
+粗棕榈油	cu zong lv you	2	CPO	crude palm oil
+精炼棕榈油	jing lian zong lv you	2	RBD palm olein	RBD palm oil
+棕榈仁	zong lv ren	2	kernel sawit	palm kernel
+椰子油	ye zi you	2	minyak kelapa	coconut oil
+椰子粉	ye zi fen	2	santan bubuk	coconut powder
+椰奶	ye nai	2	santan	coconut milk
+椰汁	ye zhi	2	air kelapa	coconut water
+椰壳	ye ke	2	tempurung kelapa	coconut shell
+椰干	ye gan	2	kopra	copra
+椰丝	ye si	2	kelapa parut	desiccated coconut
+酱油	jiang you	2	kecap asin	soy sauce
+甜酱油	tian jiang you	2	kecap manis	sweet soy sauce
+辣椒酱	la jiao jiang	2	sambal	chili sauce
+虾酱	xia jiang	2	terasi	shrimp paste
+鱼露	yu lu	2	kecap ikan	fish sauce
+蚝油	hao you	2	saus tiram	oyster sauce
+番茄酱	fan qie jiang	2	saus tomat	tomato sauce
+咖喱	ga li	2	kari	curry
+香料	xiang liao	2	rempah-rempah	spices
+胡椒	hu jiao	2	lada	pepper
+白胡椒	bai hu jiao	2	lada putih	white pepper
+黑胡椒	hei hu jiao	2	lada hitam	black pepper
+丁香	ding xiang	2	cengkeh	clove
+肉桂	rou gui	2	kayu manis	cinnamon
+肉豆蔻	rou dou kou	2	pala	nutmeg
+姜黄	jiang huang	2	kunyit	turmeric
+生姜	sheng jiang	2	jahe	ginger
+大蒜	da suan	2	bawang putih	garlic
+洋葱	yang cong	2	bawang bombay	onion
+红葱头	hong cong tou	2	bawang merah	shallot
+辣椒	la jiao	2	cabai	chili
+干辣椒	gan la jiao	2	cabai kering	dried chili
+香茅	xiang mao	2	serai	lemongrass
+香草	xiang cao	2	vanili	vanilla
+燕窝	yan wo	2	sarang burung walet	bird's nest
+海参	hai shen	2	teripang	sea cucumber
+鱼翅	yu chi	2	sirip hiu	shark fin
+鱼胶	yu jiao	2	pundi ikan	fish maw
+冻鱼	dong yu	2	ikan beku	frozen fish
+金枪鱼	jin qiang yu	2	tuna	tuna
+带鱼	dai yu	2	ikan layur	hairtail
+鲭鱼	qing yu	2	ikan kembung	mackerel
+鱿鱼	you yu	2	cumi-cumi	squid
+墨鱼	mo yu	2	sotong	cuttlefish
+章鱼	zhang yu	2	gurita	octopus
+虾仁	xia ren	2	udang kupas	peeled shrimp
+带壳虾	dai ke xia	2	udang kulit	shell-on shrimp
+黑虎虾	hei hu xia	2	udang windu	tiger shrimp
+白虾	bai xia	2	udang vaname	white shrimp
+龙虾	long xia	2	lobster	lobster
+螃蟹	pang xie	2	kepiting	crab
+蟹肉	xie rou	2	daging kepiting	crab meat
+扇贝	shan bei	2	kerang	scallop
+鱼粉	yu fen	2	tepung ikan	fish meal
+虾干	xia gan	2	udang kering	dried shrimp
+干货	gan huo	2	barang kering	dried goods
+咸鱼	xian yu	2	ikan asin	salted fish
+水果	shui guo	2	buah	fruit
+榴莲	liu lian	2	durian	durian
+香蕉	xiang jiao	2	pisang	banana
+芒果	mang guo	2	mangga	mango
+菠萝	bo luo	2	nanas	pineapple
+红毛丹	hong mao dan	2	rambutan	rambutan
+山竹	shan zhu	2	manggis	mangosteen
+龙眼	long yan	2	kelengkeng	longan
+荔枝	li zhi	2	leci	lychee
+椰青	ye qing	2	kelapa muda	young coconut
+火龙果	huo long guo	2	buah naga	dragon fruit
+苹果	ping guo	2	apel	apple
+橙子	cheng zi	2	jeruk	orange
+冻干	dong gan	2	freeze dried	freeze dried
+果干	guo gan	2	buah kering	dried fruit
+果酱	guo jiang	2	selai	jam
+果汁	guo zhi	2	jus	juice
+饮料	yin liao	2	minuman	beverage
+矿泉水	kuang quan shui	2	air mineral	mineral water
+奶粉	nai fen	2	susu bubuk	milk powder
+全脂奶粉	quan zhi nai fen	2	susu bubuk full cream	whole milk powder
+炼乳	lian ru	2	susu kental manis	condensed milk
+黄油	huang you	2	mentega	butter
+奶酪	nai lao	2	keju	cheese
+冰淇淋	bing qi lin	2	es krim	ice cream
+饼干	bing gan	2	biskuit	biscuit
+方便面	fang bian mian	2	mi instan	instant noodles
+挂面	gua mian	2	mi kering	dried noodles
+米粉	mi fen	2	bihun	rice vermicelli
+糖果	tang guo	2	permen	candy
+巧克力	qiao ke li	2	cokelat	chocolate
+零食	ling shi	2	camilan	snack
+膨化食品	peng hua shi pin	2	makanan ringan ekstrusi	puffed snack
+肉干	rou gan	2	dendeng	jerky
+罐头	guan tou	2	makanan kalengan	canned food
+调味料	tiao wei liao	2	bumbu	seasoning
+调料包	tiao liao bao	2	bumbu sachet	seasoning packet
+植检证	zhi jian zheng	2	sertifikat fitosanitari	phytosanitary certificate
+卫生证	wei sheng zheng	2	sertifikat kesehatan	health certificate
+熏蒸证	xun zheng zheng	2	sertifikat fumigasi	fumigation certificate
+动检证	dong jian zheng	2	sertifikat karantina hewan	animal quarantine certificate
