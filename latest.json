@@ -1,7 +1,7 @@
 {
-  "version": "0.7.40",
-  "file": "AI-Typing-Translator-Windows-IME-v0.7.40.zip",
-  "size": 65315177,
+  "version": "0.7.41",
+  "file": "AI-Typing-Translator-Windows-IME-v0.7.41.zip",
+  "size": 65315320,
   "date": "2026-12-06",
-  "notes": "新增「文件」：主界面侧边栏里的文件库（可自选文件夹，默认 D 盘），浏览、多标签、拖入文件、预览/文本编辑、置顶、搜索、分类。同时包含 0.7.39 的新侧边栏。"
+  "notes": "文件模块更新到最新版（点侧边栏「文件」直接打开文件库），其余同 0.7.40。"
 }
