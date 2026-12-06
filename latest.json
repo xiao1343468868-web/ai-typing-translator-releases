@@ -1,7 +1,7 @@
 {
-  "version": "0.7.38",
-  "file": "AI-Typing-Translator-Windows-IME-v0.7.38.zip",
-  "size": 65264600,
+  "version": "0.7.39",
+  "file": "AI-Typing-Translator-Windows-IME-v0.7.39.zip",
+  "size": 65266423,
   "date": "2026-12-06",
-  "notes": "修复：网页窗口里点 ChatGPT 等入口后一直停在入口页的问题（网页被入口页盖住）。"
+  "notes": "主界面新侧边栏：顶部「快速搜索」（Alt+空格）、「今日概览」和首次设置搬进主界面；我的内容（笔记/任务/看板/收藏/复习）、工具（文件位置预留、网页）；左下「输入法」「设置」分开，输入法功能按用途摆在一页里，不再折叠。"
 }
