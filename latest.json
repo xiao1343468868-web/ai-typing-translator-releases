@@ -1,7 +1,7 @@
 {
-  "version": "0.8.7",
-  "file": "AI-Typing-Translator-Windows-IME-v0.8.7.zip",
-  "size": 65772156,
+  "version": "0.8.8",
+  "file": "AI-Typing-Translator-Windows-IME-v0.8.8.zip",
+  "size": 65784141,
   "date": "2026-12-09",
-  "notes": "新增「行情关注」（测试版）：支持自由搜索和组合汇率（Frankfurter/ECB 免密钥）以及指数与股票（Yahoo 测试源），默认红涨绿跌；「今天」页新增行情小卡片；笔记输入 /行情 可插入带时间的价格快照。"
+  "notes": "行情关注升级：新增中文证券搜索（免密钥，可直接中文搜上证指数、智谱、宁德时代、茅台、美港股等），并加入印尼股市（IDX 综合指数与热门蓝筹，输入 4 位代码优先匹配 .JK，印尼盾股价整数显示）。"
 }
