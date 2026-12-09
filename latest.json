@@ -1,7 +1,7 @@
 {
-  "version": "0.8.6",
-  "file": "AI-Typing-Translator-Windows-IME-v0.8.6.zip",
-  "size": 65677913,
+  "version": "0.8.7",
+  "file": "AI-Typing-Translator-Windows-IME-v0.8.7.zip",
+  "size": 65772156,
   "date": "2026-12-09",
-  "notes": "修复设置里「上传令牌」那一行排版错乱、填不了令牌的问题。带上「我的成果」，以及 AI 日报 / 周报（默认关，在设置里自己打开）。"
+  "notes": "新增「行情关注」（测试版）：支持自由搜索和组合汇率（Frankfurter/ECB 免密钥）以及指数与股票（Yahoo 测试源），默认红涨绿跌；「今天」页新增行情小卡片；笔记输入 /行情 可插入带时间的价格快照。"
 }
